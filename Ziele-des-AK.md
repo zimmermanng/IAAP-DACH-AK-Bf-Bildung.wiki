@@ -1,5 +1,3 @@
-# Ziele des AK Bildungspolitik
-
 1.	Barrierefreiheit in Studium, Ausbildung integrieren 
 1.	studentische Projekte mit eTwinning und Erasmus+ zu Inklusion, BF & DBF
 1.	Berufsbild Barrierefreiheitsspezialist auch um zukünftige Mitarbeiter_innen zu finden 
