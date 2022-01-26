@@ -13,18 +13,40 @@ Dies ist ein Arbeitskreis des [IAAP-DACH](https://iaap-dach.org/).
 Name des AKs
 
 * Vorschlag: Barrierefreiheit in der Bildung
+* Wo kommt "Inklusion" vor? 
+* Oft kommt Barrierefreiheit beim Thema Inklusion nicht vor.
+* Können wir die Beziehung Bf. zu Inklusion in einer "Definition" klären, als Abgrenzung?
+* Titel kann ggf. später verändert werden
+* Untertitel "Ausbildung von Professionals"?
+* Entscheidung (Konsens): Barrierefreiheit in der Bildung
 
 Wahl der Leiter
 
+* Vorschlag: Michael Düren, Gottfried Zimmermann
+* Keine anderen Vorschläge
+* Entscheidung (Konsens): Michael Düren, Gottfried Zimmermann
+
 Regelmäßige Meetings
 
-Vertraulichkeitsstufe der Arbeitsdokumente
+* Vorschlag: 4. Mittwoch im ungeraden Monat 15-17 Uhr 
+* Gottfried: Umfrage nach dem besten Termin in der Woche
+* Entscheidung (Konsens): 2-monatlicher Rhythmus
 
 ## Infrastruktur
 
 Mailverteiler
 
-[gitlab.bf-hdm.de/iaap-dach](https://gitlab.bf-hdm.de/iaap-dach)
+* Ursula: überprüft, ob DVBS eine Mailing Liste einrichten kann.
+* Sonst: Gottfried richtet einen ein: ak-bf-bildung@hdm-stuttgart.de
+
+gitlab: <https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung>
+
+* Entscheidung (Konsens): gitlab-Projekt ist öffentlich zum Lesen
+* Entscheidung (Konsens): Protokolle sind zunächst für 1 Woche nur für AK-Mitglieder lesend und schreibend zugänglich, danach öffentlich zum Lesen
+
+Erklärung der Aktivitäten (Issues)
+
+* #1 (Test-Aktivität)
 
 ## Themen und Priorisierung
 
