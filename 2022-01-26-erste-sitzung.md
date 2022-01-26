@@ -97,3 +97,5 @@ Thema elektronische Prüfungen
 Thema: Wer ist für die Erklärung zur Barrierefreiheit zuständig? Was ist die Granularitätsebene dafür? -> AG von BFIT-Bund
 
 ## Abschluss
+
+Kann gitlab auf Englisch einstellt werden?
