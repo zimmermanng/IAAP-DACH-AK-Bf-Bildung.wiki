@@ -44,9 +44,7 @@ gitlab: <https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung>
 * Entscheidung (Konsens): gitlab-Projekt ist öffentlich zum Lesen
 * Entscheidung (Konsens): Protokolle sind zunächst für 1 Woche nur für AK-Mitglieder lesend und schreibend zugänglich, danach öffentlich zum Lesen
 
-Erklärung der Aktivitäten (Issues)
-
-* #1 (Test-Aktivität)
+Wir verwenden Issues für unsere Aktivitäten.
 
 ## Themen und Priorisierung
 
@@ -83,12 +81,12 @@ Diese Struktur wird immer im Fluss sein.
 
 ## Issues & Task Forces
 
-\#2: Zum Themenblock "Curriculum"
+#2: Zum Themenblock "Curriculum"
 
 * DB in Design- und Entwicklungsprozessen
 * BITV 2.0 aktuell nicht Teil der Ausbildung
 
-\#3: Barrierefreie Format im Lernkontext
+#3: Barrierefreie Format im Lernkontext
 
 Thema elektronische Prüfungen
 
