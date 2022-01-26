@@ -1,16 +1,18 @@
 # AK Barrierefreiheit in der Bildung - Meeting 2022-01-26
 
-Anwesend:
+Meeting-Raum: [<span dir="">https://zoom.us/j/93855211936?pwd=dnZwTmQxZkVYR05xVUs1Q0JMREJqQT09</span>](https://zoom.us/j/93855211936?pwd=dnZwTmQxZkVYR05xVUs1Q0JMREJqQT09)
 
 ## Begrüßung
 
-Dies ist ein Arbeitskreis des IAAP-DACH.
+Dies ist ein Arbeitskreis des [IAAP-DACH](https://iaap-dach.org/).
 
 ## Vorstellung der Anwesenden
 
 ## Housekeeping
 
 Name des AKs
+
+* Vorschlag: Barrierefreiheit in der Bildung
 
 Wahl der Leiter
 
