@@ -3,7 +3,7 @@
 ## Meetings und Protokolle
 
 In chronologisch absteigender Reihenfolge:
-- [2022-01-26 Erste Sitzung](2022-01-26-erste-sitzung)
+- [2022-01-26 Sitzung](2022-01-26-meeting-minutes)
 
 ## Themenbereiche
 
