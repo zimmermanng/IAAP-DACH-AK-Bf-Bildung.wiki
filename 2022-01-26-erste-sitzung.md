@@ -13,7 +13,7 @@ Dies ist ein Arbeitskreis des [IAAP-DACH](https://iaap-dach.org/).
 Name des AKs
 
 * Vorschlag: Barrierefreiheit in der Bildung
-* Wo kommt "Inklusion" vor? 
+* Wo kommt "Inklusion" vor?
 * Oft kommt Barrierefreiheit beim Thema Inklusion nicht vor.
 * Können wir die Beziehung Bf. zu Inklusion in einer "Definition" klären, als Abgrenzung?
 * Titel kann ggf. später verändert werden
@@ -28,7 +28,7 @@ Wahl der Leiter
 
 Regelmäßige Meetings
 
-* Vorschlag: 4. Mittwoch im ungeraden Monat 15-17 Uhr 
+* Vorschlag: 4. Mittwoch im ungeraden Monat 15-17 Uhr
 * Gottfried: Umfrage nach dem besten Termin in der Woche
 * Entscheidung (Konsens): 2-monatlicher Rhythmus
 
@@ -37,7 +37,7 @@ Regelmäßige Meetings
 Mailverteiler
 
 * Ursula: überprüft, ob DVBS eine Mailing Liste einrichten kann.
-* Sonst: Gottfried richtet einen ein: ak-bf-bildung@hdm-stuttgart.de
+* Sonst: Gottfried richtet einen ein: [ak-bf-bildung@hdm-stuttgart.de](mailto:ak-bf-bildung@hdm-stuttgart.de)
 
 gitlab: <https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung>
 
@@ -50,17 +50,17 @@ Erklärung der Aktivitäten (Issues)
 
 ## Themen und Priorisierung
 
-Die folgenden relevanten Themen wurden im Zielworkshop (08.12.2022) und beim ersten IAAP-DACH Mitgliedertreffen (13.07.2021) vorgeschlagen (Clustering durch Michael Wahl und Gottfried Zimmermann):
+Die folgenden relevanten Themen wurden im Zielworkshop (08.12.2021) und beim ersten IAAP-DACH Mitgliedertreffen (13.07.2021) vorgeschlagen (Clustering durch Michael Wahl und Gottfried Zimmermann):
 
 1. **Curriculum**
    - Barrierefreiheit in Studium und Ausbildung integrieren (Hochschulen, Ausbildungsberufe, Lehramt)
    - Digitale Barrierefreiheit in den Bereichen Informatik, soziale Arbeit und Gesundheitswesen
    - Zusammenhang: Universal Design für Learning, Accessibility, Inklusion
-   - Mit Hochschulen/Lehrenden/Studierenden/Azubis in Kontakt treten, ggf. Projekte für Seminare vorschlagen oder vorstellen
+   - Mit Hochschulen/Lehrenden/Studierenden/Tutor\*innen/Azubis in Kontakt treten, ggf. Projekte für Seminare vorschlagen oder vorstellen
 2. **Zertifizierung**
    - Berufsbild Spezialist für Barrierefreiheit
    - Lehrpfad für Zertifizierungen – Zertifikat für Lehrende
-   - Zertifikate für Studierende: Möglichkeiten der Finanzierung
+   - Zertifikate für Studierende und Tutor\*innen: Möglichkeiten der Finanzierung
 3. **Gemeinsame Projekte**
    - ERASMUS+
    - eTwinning
@@ -74,10 +74,26 @@ Die folgenden relevanten Themen wurden im Zielworkshop (08.12.2022) und beim ers
    - Tools
    - Bibliotheksverbünde
    - PDFs und andere Dokumente
+   - EPUB3
    - Wissensmanagement (YouTube, Checklisten, ...)
    - Videos
    - Immersive Technologien (VR/AR)
 
+Diese Struktur wird immer im Fluss sein.
+
 ## Issues & Task Forces
+
+\#2: Zum Themenblock "Curriculum"
+
+* DB in Design- und Entwicklungsprozessen
+* BITV 2.0 aktuell nicht Teil der Ausbildung
+
+\#3: Barrierefreie Format im Lernkontext
+
+Thema elektronische Prüfungen
+
+* Hat auch curriculare Aspekte, nicht nur rechtliche
+
+Thema: Wer ist für die Erklärung zur Barrierefreiheit zuständig? Was ist die Granularitätsebene dafür? -> AG von BFIT-Bund
 
 ## Abschluss
