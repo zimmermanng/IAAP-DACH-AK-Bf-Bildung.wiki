@@ -54,7 +54,7 @@ Mecklenburg-Vorpommern:
 - Tommy Mahajan - in privater Sacher unterwegs - blinder Student an der Hochschule iUBH
 
 Sachsen:
-- Studiendekan Informatik TU Dresden, Beauftragter für Studierende mit Behinderung, Sprecher GI FG Informatik und Inklusion
+- Gerhard Weber, Studiendekan Informatik TU Dresden, Beauftragter für Studierende mit Behinderung, Sprecher GI FG Informatik und Inklusion
 - Uwe Dombeck - Zentraler Webkoordinator für digitale Barrierefreiheit an der TU Chemnitz (sehe mich auch irgendwie zusätzlich in der anderen Gruppe, davon habe ich aber noch nichts gehört)
 
 Sachsen-Anhalt:
