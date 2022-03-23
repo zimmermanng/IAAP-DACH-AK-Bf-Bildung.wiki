@@ -8,7 +8,7 @@
 - Die Möglichkeit zur Weiterbilung geben.
 - Die BFIT-Bund Taskforce [Netzwerksammlung B: Barrierefreie Lerninhalte, Prüfungen, Standardisierungen](https://gitlab.bf-hdm.de/bfit/ag12/workspace/-/issues/2) hat sich auch bereits mit diesem Thema befasst.
 
-Die Taskforce sollte sich bald treffen.
+Die Taskforce sollte sich bald treffen. Gottfried wird dazu eine Terminabfrage unter den dem Issue zugewiesenen Teilnehmenden machen.
 
 3. Issue #2 Thema Curriculum
 
