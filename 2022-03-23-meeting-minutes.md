@@ -2,6 +2,9 @@
 - Es werden keine Probleme gemeldet.
 
 2. Issue #3 Barrierefreie Formate in Lernkontexten
+
+Gottfried hat dazu eine Wikiseite eingerichtet: [ressourcensammlung barrierefreie dokumente](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/wikis/ressourcensammlung-barrierefreie-dokumente), die von allen editiert und ergänzt werden kann.
+
 - Auch frühere Versionen berücksichtigen, die z.T. aus Datenschutzgründen noch in Benutzung sind.
 - Auch kommerzielle Tools berücksichtigen.
 - Auch Hinweise zur Word-Nutzung verlinken.
@@ -17,5 +20,19 @@ Schulen bekommen per Staatsvertrag Servicestellen zugewiesen, zur Erstellung bar
 Im Wiki sollten die verschiedenen Formate bewertet werden, zumindest anhand von Vor- und Nachteilen.
 
 3. Issue #2 Thema Curriculum
+
+- Gerhard hat schon vieles vorgearbeitet.
+- Wir sollten auch Vertreter anderer (nicht technischer) Studiengänge hinzunehmen: Architektur, Politikwissenschaften.
+- Auch bauliche Barrierefreiheit ist wichtig.
+- Studiengang "Barrierefreie Kommunikation" an der Uni Hildesheim einbinden? (Michael Wahl wird Kontakt herstellen)
+- Pflicht-Seminar zu Barrierefreiheit im HCI-Studiengang an der Uni Siegen geplant.
+- Als Einstieg bzw. Sensibilisierung eignen sich Smartphones, in denen viele BF-Features eingebaut sind.
+- Können wir dazu ein Wiki aufbauen?
+- Eine Übersicht über relevante Hochschulen, Studiengänge und Inhalte wäre gut.
+- IWAC (ERASMUS+ Projekt) hat eine nicht repräsentative Umfrage unter Hochschulen in BW gemacht. Gottfried wird die Ergebnisse teilen.
+- Welche Ausbildungen bzw. Studiengänge würden sich eignen, das Thema Bf. zu vermitteln?
+- Den Mehrwert von Bf. für alle betonen.
+
+Termin für ein Taskforce-Meeting: 12. April von 11-12 Uhr. Michael D. wird dazu einladen.
 
 4. Abschluss
