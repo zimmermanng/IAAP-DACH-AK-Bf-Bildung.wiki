@@ -36,3 +36,7 @@ Im Wiki sollten die verschiedenen Formate bewertet werden, zumindest anhand von 
 Termin für ein Taskforce-Meeting: 12. April von 11-12 Uhr. Michael D. wird dazu einladen.
 
 4. Abschluss
+
+Letzte Woche gab es ein Treffen der Hochschulen zu Moodle. Francis Zinke war dabei.
+
+Aufgrund der Nach-Corona-Situation ist es wichtig, die Lehrmaterialien barrierefrei zu machen. Long-COVID hat dazu beigetragen, dass sich der Kreis derer, die von Bf. profitieren, vergrößert hat. Es gibt hier noch Forschungsbedarf.
