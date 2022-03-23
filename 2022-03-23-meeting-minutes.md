@@ -1,5 +1,5 @@
 Anwesende: 
-Jens Voegler, Michael Wahl, Anne Haage, Benjamin Tannert, Birgit Peboeck, Sven Bittenbinder, Uwe Dombeck, Francis Zinke, Gerhard Weber, Nadine Sienel, Nina König, Oliver Meier, Rebecca Bahr, Sarah Böhlau, Sahra Bohnert, Verena Herwig, Wolfgang Schmidt-Sielex, Alexander Pfingstl, Rich Powers, Christina Broo, Gottfreid Zimmermann, Michael Düren
+Jens Voegler, Michael Wahl, Anne Haage, Benjamin Tannert, Birgit Peboeck, Sven Bittenbinder, Uwe Dombeck, Francis Zinke, Gerhard Weber, Nadine Sienel, Nina König, Oliver Meier, Rebecca Bahr, Sarah Böhlau, Sahra Bohnert, Verena Herwig, Wolfgang Schmidt-Sielex, Alexander Pfingstl, Rich Powers, Christina Broo, Gottfried Zimmermann, Michael Düren
 
 ## 1. Nutzung gitlab: Gibt es Anwendungsprobleme? Können alle drauf zugreifen?
 - Es werden keine Probleme gemeldet.
