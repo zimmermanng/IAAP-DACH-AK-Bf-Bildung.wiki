@@ -4,9 +4,27 @@ Hinweis: Dies ist eine in Arbeit befindliche Sammlung von Ressourcen zur Erstell
 
 TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für MS Office 2007, 2013, 2016 und 2019. https://tu-dresden.de/agsbs/dokumente
 
+Microsoft. (o. J.). Gestalten barrierefreier Word-Dokumente für Personen mit Behinderungen. Abgerufen 1. März 2021, von https://support.microsoft.com/de-de/office/gestalten-barrierefreier-word-dokumente-für-personen-mit-behinderungen-d9bf3683-87ac-47ea-b91a-78dcacb3c66d
+- Die offizielle Anleitung von Microsoft für Word 365.
+
+Microsoft (MSFTEnable). (2020, Oktober 28). Creating accessible content in Office 365. https://www.youtube.com/watch?v=Y7MktsGL8-Q&t=4s
+- Demovideo zu den eingebauten Barrierefreiheitschecks für Microsoft Word und Powerpoint. Konkrete Beispiele und nützliche Tipps, einfach zu verstehen.
+
+Microsoft. (o. J.). Regeln für die Barrierefreiheitsprüfung. Abgerufen 17. Februar 2021, von https://support.microsoft.com/de-de/office/regeln-für-die-barrierefreiheitsprüfung-651e08f2-0fc3-4e10-aaca-74b4a67101c1
+- Dokumentation, welche Kriterien Word 365 in der eingebauten Barrierefreiheitsprüfung überprüft.
+
 ## MS Powerpoint
 
 TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für MS Office 2007, 2013, 2016 und 2019. https://tu-dresden.de/agsbs/dokumente
+
+Microsoft. (o. J.). Gestalten barrierefreier PowerPoint-Präsentationen für Personen mit Behinderungen. Abgerufen 18. Januar 2021, von https://support.microsoft.com/de-de/office/gestalten-barrierefreier-powerpoint-präsentationen-für-personen-mit-behinderungen-6f7772b2-2f33-4bd2-8ca7-dae3b2b3ef25
+- Die offizielle Anleitung von Microsoft für Powerpoint 365.
+
+Microsoft (MSFTEnable). (2020, Oktober 28). Creating accessible content in Office 365. https://www.youtube.com/watch?v=Y7MktsGL8-Q&t=4s
+- Demovideo zu den eingebauten Barrierefreiheitschecks für Microsoft Word und Powerpoint. Konkrete Beispiele und nützliche Tipps, einfach zu verstehen.
+
+Microsoft. (o. J.). Regeln für die Barrierefreiheitsprüfung. Abgerufen 17. Februar 2021, von https://support.microsoft.com/de-de/office/regeln-für-die-barrierefreiheitsprüfung-651e08f2-0fc3-4e10-aaca-74b4a67101c1
+- Dokumentation, welche Kriterien Powerpoint 365 in der eingebauten Barrierefreiheitsprüfung überprüft.
 
 ## InDesign
 
