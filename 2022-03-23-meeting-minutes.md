@@ -6,6 +6,10 @@
 - Auch kommerzielle Tools berücksichtigen.
 - Auch Hinweise zur Word-Nutzung verlinken.
 - Die Möglichkeit zur Weiterbilung geben.
+- Die BFIT-Bund Taskforce [Netzwerksammlung B: Barrierefreie Lerninhalte, Prüfungen, Standardisierungen](https://gitlab.bf-hdm.de/bfit/ag12/workspace/-/issues/2) hat sich auch bereits mit diesem Thema befasst.
+
+Die Taskforce sollte sich bald treffen.
 
 3. Issue #2 Thema Curriculum
+
 4. Abschluss
