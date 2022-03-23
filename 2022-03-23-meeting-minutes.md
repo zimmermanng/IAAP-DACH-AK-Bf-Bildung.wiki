@@ -40,3 +40,5 @@ Termin für ein Taskforce-Meeting: 12. April von 11-12 Uhr. Michael D. wird dazu
 Letzte Woche gab es ein Treffen der Hochschulen zu Moodle. Francis Zinke war dabei.
 
 Aufgrund der Nach-Corona-Situation ist es wichtig, die Lehrmaterialien barrierefrei zu machen. Long-COVID hat dazu beigetragen, dass sich der Kreis derer, die von Bf. profitieren, vergrößert hat. Es gibt hier noch Forschungsbedarf.
+
+Nächstes Meeting des AK: Mi 25.05. um 15-17 Uhr
