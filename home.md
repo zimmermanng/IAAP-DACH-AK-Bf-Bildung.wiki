@@ -1,11 +1,5 @@
 # Wiki des AK Barrierefreiheit in der Bildung (IAAP-DACH)
 
-## Meetings und Protokolle
-
-In chronologisch absteigender Reihenfolge:
-- [2022-03-23 Sitzung](2022-03-23-meeting-minutes)
-- [2022-01-26 Sitzung](2022-01-26-meeting-minutes)
-
 ## Themenbereiche
 
 Die folgende Liste der Themenbereiche spiegelt nur den aktuellen Stand wider und kann jederzeit geändert werden.
@@ -40,3 +34,13 @@ Die folgende Liste der Themenbereiche spiegelt nur den aktuellen Stand wider und
    - Wissensmanagement (YouTube, Checklisten, ...)
    - Videos
    - Immersive Technologien (VR/AR)
+
+## Meetings und Protokolle
+
+In chronologisch absteigender Reihenfolge:
+- [2022-03-23 Sitzung](2022-03-23-meeting-minutes)
+- [2022-01-26 Sitzung](2022-01-26-meeting-minutes)
+
+## Zwischenergebnisse AK Barrierefreie Formate in Lernkontexten 
+
+- [Ressourcensammlung zu barrierefreien Dokumenten](ressourcensammlung-barrierefreie-dokumente)
