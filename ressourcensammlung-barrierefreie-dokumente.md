@@ -69,3 +69,7 @@ Das zentrale Format ist ein angepasstes Markdown und kann so in verschiedene For
 
 \[1\] https://tu-dresden.de/tu-dresden/universitaetskultur/diversitaet-inklusion/agsbs/verfahren-der-arbeitsgruppe-als-befugte-stelle  
 \[2\] https://tu-dresden.de/tu-dresden/universitaetskultur/diversitaet-inklusion/agsbs/uebertragungsservice-1/barrierefreie-dokumente/index \[3\] https://elvis.inf.tu-dresden.de/wiki/index.php/Dateienstruktur_bei_der_AGSBS
+
+## E-Buch (in Schulen verwendet)
+
+[E-Buch-Steckbrief](https://www.augenbit.de/wiki/index.php?title=E-Buch-Steckbrief) ist ein Wordformat, das in Schulen verwendet wird. Es wurde von der Blista spezifiziert.
