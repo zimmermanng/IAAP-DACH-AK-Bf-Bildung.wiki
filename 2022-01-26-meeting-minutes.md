@@ -24,6 +24,7 @@ Nordrhein-Westfalen:
 - Udo Teßmer, Universität Duisburg-Essen, Zentrum für Informations- und Medienzentrum
 - Luisa Gregory, aus der Hochschulrektorenkonferenz HRK, darin aus dem Projekt HFD - Hochschulforum Digitalisierung - wir betreuen eine AG Digitale Barrierefreiheit
 - Erdmuthe MzB Leiterin: LBIT Hessen Durchsetzungs- und Überwachungsstelle
+- Michael Johannfunke, ZAB - Zentrale Anlaufstelle Barrierefrei der Universität Bielefeld
 
 Hessen:
 - Linda Rustemeier, Goethe-Universität Frankfurt, studiumdigitale, HessenHub Innovationsforum Barrierefreiheit
