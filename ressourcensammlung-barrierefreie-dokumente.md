@@ -30,6 +30,8 @@ Microsoft (MSFTEnable). (2020, Oktober 28). Creating accessible content in Offic
 Microsoft. (o. J.). Regeln für die Barrierefreiheitsprüfung. Abgerufen 17. Februar 2021, von https://support.microsoft.com/de-de/office/regeln-für-die-barrierefreiheitsprüfung-651e08f2-0fc3-4e10-aaca-74b4a67101c1
 - Dokumentation, welche Kriterien Powerpoint 365 in der eingebauten Barrierefreiheitsprüfung überprüft.
 
+8-Punkte-Checkliste für barrierefreie Word-Dokumente von der sächsischen Überwachungsstelle: https://www.dzblesen.de/ueber-uns/fachthemen-kooperationen-projekte/ueberwachungsstelle-in-sachsen#checkliste
+
 ## InDesign
 
 TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für InDesign. https://tu-dresden.de/agsbs/dokumente
@@ -39,6 +41,8 @@ TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitunge
 Accessibility Feedback Form für Adobe auf Englisch: https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=SJHKT9
 
 Börsenverein des deutschen Buchhandels. Webinare und Leitfäden zu PDF. https://www.boersenverein.de/beratung-service/barrierefreiheit/
+
+9-Punkte-Checkliste für barrierefreie PDF-Dokumente von der sächsischen Überwachungsstelle: https://www.dzblesen.de/ueber-uns/fachthemen-kooperationen-projekte/ueberwachungsstelle-in-sachsen#checkliste
 
 PDF Accessibility Checker (PAC3) - kostenfreies Tool zur Prüfung von PDF-Dokumenten (inkl. Screenreader-Vorschau): https://www.access-for-all.ch/ch/pdf-accessibility-checker-pac.html
 
