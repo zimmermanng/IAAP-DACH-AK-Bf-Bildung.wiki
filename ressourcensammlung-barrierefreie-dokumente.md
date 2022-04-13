@@ -55,9 +55,13 @@ Kostenpflichtige Werkzeuge und PlugIns:
 
 Börsenverein des deutschen Buchhandels. Webinare und Leitfäden zu EPUB. https://www.boersenverein.de/beratung-service/barrierefreiheit/
 
+siehe auch Netzwerksammlung B: Barrierefreie Lerninhalte, Prüfungen, Standardisierungen: https://gitlab.bf-hdm.de/bfit/ag12/workspace/-/issues/2 
+
 ## Video
 
-Publikation: Puhl, Steffen; Lerche, Simone: Barrierefreie Videos in der Hochschullehre. Eine Initiative von BIK für Alle und der Justus-Liebig-Universität Gießen, in: Hochschule als interdisziplinäres barrierefreies System, Hrsg.: Tolle, P.; Plümmer, A.; Horbach, A., Kassel: kassel university press 2019, S. 84-111, https://dx.doi.org/doi:10.19211/KUP9783737607414.
+Publikation: Puhl, Steffen; Lerche, Simone: Barrierefreie Videos in der Hochschullehre. Eine Initiative von BIK für Alle und der Justus-Liebig-Universität Gießen, in: Hochschule als interdisziplinäres barrierefreies System, Hrsg.: Tolle, P.; Plümmer, A.; Horbach, A., Kassel: kassel university press 2019, S. 84-111, https://dx.doi.org/doi:10.19211/KUP9783737607414.v
+
+siehe auch Netzwerksammlung B: Barrierefreie Lerninhalte, Prüfungen, Standardisierungen: https://gitlab.bf-hdm.de/bfit/ag12/workspace/-/issues/2 
 
 ## Produktionsprozess für barrierefreie Lernmaterialien
 
