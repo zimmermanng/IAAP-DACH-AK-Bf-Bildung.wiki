@@ -40,6 +40,13 @@ Accessibility Feedback Form für Adobe auf Englisch: https://adobe.allegiancetec
 
 Börsenverein des deutschen Buchhandels. Webinare und Leitfäden zu PDF. https://www.boersenverein.de/beratung-service/barrierefreiheit/
 
+PDF Accessibility Checker (PAC3) - kostenfreies Tool zur Prüfung von PDF-Dokumenten (inkl. Screenreader-Vorschau): https://www.access-for-all.ch/ch/pdf-accessibility-checker-pac.html
+
+Kostenpflichtige Werkzeuge und PlugIns:
+* axesWord zum Export standardkonformer PDF-Dokumente aus Word
+* axesPDF zur Nachbereitung von PDF-Dokumenten 
+* MadeToTag zum Export standardkonformer PDF-Dokumente aus InDesign
+
 ## EPUB
 
 Börsenverein des deutschen Buchhandels. Webinare und Leitfäden zu EPUB. https://www.boersenverein.de/beratung-service/barrierefreiheit/
