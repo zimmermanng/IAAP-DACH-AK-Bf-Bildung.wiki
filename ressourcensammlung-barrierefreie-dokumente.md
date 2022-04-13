@@ -17,6 +17,8 @@ Microsoft (MSFTEnable). (2020, Oktober 28). Creating accessible content in Offic
 Microsoft. (o. J.). Regeln für die Barrierefreiheitsprüfung. Abgerufen 17. Februar 2021, von https://support.microsoft.com/de-de/office/regeln-für-die-barrierefreiheitsprüfung-651e08f2-0fc3-4e10-aaca-74b4a67101c1
 - Dokumentation, welche Kriterien Word 365 in der eingebauten Barrierefreiheitsprüfung überprüft.
 
+8-Punkte-Checkliste für barrierefreie Word-Dokumente von der sächsischen Überwachungsstelle: https://www.dzblesen.de/ueber-uns/fachthemen-kooperationen-projekte/ueberwachungsstelle-in-sachsen#checkliste
+
 ## MS Powerpoint
 
 TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für MS Office 2007, 2013, 2016 und 2019. https://tu-dresden.de/agsbs/dokumente
@@ -29,8 +31,6 @@ Microsoft (MSFTEnable). (2020, Oktober 28). Creating accessible content in Offic
 
 Microsoft. (o. J.). Regeln für die Barrierefreiheitsprüfung. Abgerufen 17. Februar 2021, von https://support.microsoft.com/de-de/office/regeln-für-die-barrierefreiheitsprüfung-651e08f2-0fc3-4e10-aaca-74b4a67101c1
 - Dokumentation, welche Kriterien Powerpoint 365 in der eingebauten Barrierefreiheitsprüfung überprüft.
-
-8-Punkte-Checkliste für barrierefreie Word-Dokumente von der sächsischen Überwachungsstelle: https://www.dzblesen.de/ueber-uns/fachthemen-kooperationen-projekte/ueberwachungsstelle-in-sachsen#checkliste
 
 ## InDesign
 
