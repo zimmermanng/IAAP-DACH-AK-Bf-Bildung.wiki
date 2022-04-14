@@ -1,3 +1,5 @@
+**ACHTUNG! DIESER INHALT WURDE VERLEGT. BITTE ÄNDERUNGEN NUR NOCH IN DEN DATEIEN UNTER https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/tree/main/content.**
+
 Hinweis: Dies ist eine in Arbeit befindliche Sammlung von Ressourcen zur Erstellung barrierefreier Dokumente, erstellt von der Taskforce [Barrierefreie Formate in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/3). Das Ziel ist, daraus eine Handreichung zu machen. Die Handreichung soll die folgenden Fragen adressieren:
 - Welches Format für welche Situation verwenden? Dokumente, Folien, Formulare
 - Formatspezifische annotierte Linklisten
