@@ -46,6 +46,8 @@ Börsenverein des deutschen Buchhandels. Webinare und Leitfäden zu PDF. https:/
 
 PDF Accessibility Checker (PAC3) - kostenfreies Tool zur Prüfung von PDF-Dokumenten (inkl. Screenreader-Vorschau): https://www.access-for-all.ch/ch/pdf-accessibility-checker-pac.html
 
+Posselt, K., & Frölich, D. (2019). Barrierefreie PDF-Dokumente erstellen: Das Praxishandbuch für den Arbeitsalltag-Mit Beispielen zur Umsetzung in Adobe InDesign und Microsoft Office/LibreOffice. dpunkt. verlag.
+
 Kostenpflichtige Werkzeuge und PlugIns:
 * axesWord zum Export standardkonformer PDF-Dokumente aus Word
 * axesPDF zur Nachbereitung von PDF-Dokumenten 
@@ -71,24 +73,24 @@ Die AG SBS der TU Dresden verwendet seit mehr als 20 Jahren **HTML ohne Javascri
 
 Nachteil:
 
-* manuelle Bearbeitung benötigt ausreichend zeitlichen Vorlauf, Kosten
-* Zitierfähigkeit duch Seitenagaben, aber kein Erhalt des originalen Layouts
+* manuelle Bearbeitung benötigt ausreichend zeitlichen Vorlauf, Kosten für manuelle lange Bildschreibungen und Lektorat 
+* Zitierfähigkeit durch Seitenagaben, aber kein Erhalt des originalen Layouts
 
 Vorteile:
 
 * plattformunabhängig, da Browser breit verfügbar sind
-* unabhängig von konkreten Assistive Technologien, d.h. lesbar per Braillezeile oder Sprachsysthese bzw. mit Vergrößerungsprogramm
+* unabhängig von konkreten Assistiven Technologien, d.h. lesbar per Braillezeile oder Sprachsysthese bzw. mit Vergrößerungsprogramm
 * Mehrsprachigkeit (gute Erfahrungen mit Sprachenausbildung Englisch, Deutsch, Französisch, Japanisch)
 * lange Bildbeschreibungen mit fachlich korrekten Begriffen möglich und leicht zwischen Text und langer Bildbeschreibung navigierbar
 * Unterstützung graphischer Notationen wie UML, Schaltpläne, Zustandsübergangsdiagramme, ...
 * Schriftkompetenz in wiss. Notationen wird erworben die für schriftliche Prüfungen (Klausuren) notwendig ist.
 * für alle lesebehinderten Leser (blinde, sehbehinderte, dyslexisch)
 
-Das zentrale Format ist ein angepasstes Markdown und kann so in verschiedene Formate exportiert werden. Die Anpassungen wurden vorgenommen und Seitenzahlen und Textboxen/-rahmen umzusetzen. Mathematische Formeln werden einfach mit LaTeX umgesetzt und bei der Konvertierung nach HTML in SVG umgewandelt. Im Alternativtext der SVG steht der LaTeX-Code. MathJax wird hier nicht verwendet.
+Das zentrale Format ist ein angepasstes Markdown und kann so in verschiedene Formate exportiert werden. Die Anpassungen wurden vorgenommen um Seitenzahlen und Textboxen/-rahmen umzusetzen. Mathematische Formeln werden einfach z.B. it MathPix per Screen-OCR in LaTeX umgesetzt und bei der Konvertierung nach HTML in SVG umgewandelt. Im Alternativtext der SVG steht der LaTeX-Code. MathJax wird hier nicht verwendet.
 
 \[1\] https://tu-dresden.de/tu-dresden/universitaetskultur/diversitaet-inklusion/agsbs/verfahren-der-arbeitsgruppe-als-befugte-stelle  
 \[2\] https://tu-dresden.de/tu-dresden/universitaetskultur/diversitaet-inklusion/agsbs/uebertragungsservice-1/barrierefreie-dokumente/index \[3\] https://elvis.inf.tu-dresden.de/wiki/index.php/Dateienstruktur_bei_der_AGSBS
 
 ## E-Buch (in Schulen verwendet)
 
-[E-Buch-Steckbrief](https://www.augenbit.de/wiki/index.php?title=E-Buch-Steckbrief) ist ein Wordformat, das in Schulen verwendet wird. Es wurde von der Blista spezifiziert.
+[E-Buch-Steckbrief](https://www.augenbit.de/wiki/index.php?title=E-Buch-Steckbrief) ist ein Wordformat, das in Schulen verwendet wird. Es wurde von der Blindenstudienanstalt (Blista), Marburg spezifiziert und wird in einigen Medienzentren der Bundesländer eingesetzt, siehe z.B. https://www.blindenschule-friedberg.de/bereiche/medienzentrum/medienzentrum.
