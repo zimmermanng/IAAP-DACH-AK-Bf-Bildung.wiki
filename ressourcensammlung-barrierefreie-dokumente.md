@@ -2,7 +2,9 @@ Hinweis: Dies ist eine in Arbeit befindliche Sammlung von Ressourcen zur Erstell
 - Welches Format für welche Situation verwenden? Dokumente, Folien, Formulare
 - Formatspezifische annotierte Linklisten
 
-## Hinweise zu Formaten
+## Überblick über Anwendungsfälle und Formate
+
+Überblick über verschiedene Anwendungsfälle. Wann ist welches Format geeignet? Auch Best Practices / Pipelines. "Vom analogen zum bf. digitalen Dokument".
 
 ## MS Word
 
@@ -94,3 +96,7 @@ Das zentrale Format ist ein angepasstes Markdown und kann so in verschiedene For
 ## E-Buch (in Schulen verwendet)
 
 [E-Buch-Steckbrief](https://www.augenbit.de/wiki/index.php?title=E-Buch-Steckbrief) ist ein Wordformat, das in Schulen verwendet wird. Es wurde von der Blindenstudienanstalt (Blista), Marburg spezifiziert und wird in einigen Medienzentren der Bundesländer eingesetzt, siehe z.B. https://www.blindenschule-friedberg.de/bereiche/medienzentrum/medienzentrum.
+
+# Erklärung zur Barrierefreiheit
+
+Hinweise zur Erklärung zur Barrierefreiheit bezüglich Dokumente
