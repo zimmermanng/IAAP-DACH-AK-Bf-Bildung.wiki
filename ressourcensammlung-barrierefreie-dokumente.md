@@ -4,9 +4,17 @@ Hinweis: Dies ist eine in Arbeit befindliche Sammlung von Ressourcen zur Erstell
 
 ## Überblick über Anwendungsfälle und Formate
 
+Verantwortlich: Jens, Gottfried
+
 Überblick über verschiedene Anwendungsfälle. Wann ist welches Format geeignet? Auch Best Practices / Pipelines. "Vom analogen zum bf. digitalen Dokument".
 
-## MS Word
+## Formatspezifische Handreichungen
+
+(Immer am Anfang: Für welche Anwendungsfälle ist das Format geeignet. Ggf. wird das dann später in den Überblicksteil verschoben.)
+
+### MS Word
+
+Verantwortlich: Nadja, Finnja, Sarah
 
 TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für MS Office 2007, 2013, 2016 und 2019. https://tu-dresden.de/agsbs/dokumente
 
@@ -23,6 +31,8 @@ Microsoft. (o. J.). Regeln für die Barrierefreiheitsprüfung. Abgerufen 17. Fe
 
 ## MS Powerpoint
 
+Verantwortlich: Uwe, Christina
+
 TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für MS Office 2007, 2013, 2016 und 2019. https://tu-dresden.de/agsbs/dokumente
 
 Microsoft. (o. J.). Gestalten barrierefreier PowerPoint-Präsentationen für Personen mit Behinderungen. Abgerufen 18. Januar 2021, von https://support.microsoft.com/de-de/office/gestalten-barrierefreier-powerpoint-präsentationen-für-personen-mit-behinderungen-6f7772b2-2f33-4bd2-8ca7-dae3b2b3ef25
@@ -34,11 +44,9 @@ Microsoft (MSFTEnable). (2020, Oktober 28). Creating accessible content in Offic
 Microsoft. (o. J.). Regeln für die Barrierefreiheitsprüfung. Abgerufen 17. Februar 2021, von https://support.microsoft.com/de-de/office/regeln-für-die-barrierefreiheitsprüfung-651e08f2-0fc3-4e10-aaca-74b4a67101c1
 - Dokumentation, welche Kriterien Powerpoint 365 in der eingebauten Barrierefreiheitsprüfung überprüft.
 
-## InDesign
+### PDF Dokumente
 
-TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für InDesign. https://tu-dresden.de/agsbs/dokumente
-
-## PDF
+Verantwortlich: Uwe, Francis
 
 Accessibility Feedback Form für Adobe auf Englisch: https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=SJHKT9
 
@@ -55,21 +63,31 @@ Kostenpflichtige Werkzeuge und PlugIns:
 * axesPDF zur Nachbereitung von PDF-Dokumenten 
 * MadeToTag zum Export standardkonformer PDF-Dokumente aus InDesign
 
-## EPUB
+### PDF Formulare
+
+Verantwortlich: Birgit, Francis
+
+### Adobe Indesign
+
+Verantwortlich: Birgit
+
+TU Dresden. Anleitungen zur barrierefreien Gestaltung von Dokumenten. Anleitungen für InDesign. https://tu-dresden.de/agsbs/dokumente
+
+### EPUB
 
 Börsenverein des deutschen Buchhandels. Webinare und Leitfäden zu EPUB. https://www.boersenverein.de/beratung-service/barrierefreiheit/
 
 siehe auch Netzwerksammlung B: Barrierefreie Lerninhalte, Prüfungen, Standardisierungen: https://gitlab.bf-hdm.de/bfit/ag12/workspace/-/issues/2 
 
-## Video
+### Video
 
 Publikation: Puhl, Steffen; Lerche, Simone: Barrierefreie Videos in der Hochschullehre. Eine Initiative von BIK für Alle und der Justus-Liebig-Universität Gießen, in: Hochschule als interdisziplinäres barrierefreies System, Hrsg.: Tolle, P.; Plümmer, A.; Horbach, A., Kassel: kassel university press 2019, S. 84-111, https://dx.doi.org/doi:10.19211/KUP9783737607414.v
 
 siehe auch Netzwerksammlung B: Barrierefreie Lerninhalte, Prüfungen, Standardisierungen: https://gitlab.bf-hdm.de/bfit/ag12/workspace/-/issues/2 
 
-## Produktionsprozess für barrierefreie Lernmaterialien
+### Produktionsprozess für barrierefreie Lernmaterialien an der TU Dresden
 
-### Produktionsprozess an der TU Dresden
+Verantwortlich: Jens
 
 Die AG SBS der TU Dresden verwendet seit mehr als 20 Jahren **HTML ohne Javascript für Skripte und Bücher**. Der Produktionsprozess \[1\] wird durch ein Ticketsystem verwaltet und die Studierenden erhalten am Ende eine E-Mail zum Download des fertigen Buches bzw. einzelner Kapitel. Seit 2012 erstellen die Hilfskräfte Markdown und daraus wird das Buch in HTML generiert sowie verschiedene automatische und manuelle Qualitätsprüfungen vorgenommen \[2\]. Vorlagen mit Bildern von math. Formeln werden derzeit mit MathPix nach LaTeX konvertiert und als Bildbeschreibung mit dem Bild für blinde und sehbehinderte Leser integriert. Der genaue Aufbau wird fortlaufend dokumentiert \[3\].
 
@@ -100,3 +118,5 @@ Das zentrale Format ist ein angepasstes Markdown und kann so in verschiedene For
 # Erklärung zur Barrierefreiheit
 
 Hinweise zur Erklärung zur Barrierefreiheit bezüglich Dokumente
+
+Verantwortlich: Gerhard
