@@ -26,9 +26,20 @@ Visualle Informationen richtig auszeichnen:
 - Pipeline (Definition)
 
 - Kommandozeilentools
-   - pdf2text
-   - popplerUtil
-   - Pandoc
+   - popplerUtil (Sammlung verschiedene Tools um Informationen auf PDF zu extrahieren)
+       - pdffonts – Analyse von Schriften
+       - pdfimages – Entnahme von Bildern
+       - pdfinfo – Dokumentinformationen
+       - pdfseparate – Werkzeug zur Entnahme von Seiten
+       - pdfunite – Zusammenführen von PDF-Dateien
+       - pdfsig – prüft digitale Signaturen
+       - pdftocairo – Umwandlung von PDF nach PNG/JPEG/PDF/PS/EPS/SVG mittels Cairo
+       - pdftohtml – Umwandlung von PDF nach HTML
+       - pdftoppm – Umwandlung von PDF nach PPM/PNG/JPEG
+       - pdftops – Umwandlung von PDF nach PostScript (PS)
+       - pdftotext – Entnahme von Text
+   - [Pandoc](https://pandoc.org/) - Universalkonverter um Dateien aus Dateiformaten in anderen zu konvertieren. 
+
 
 - OCR-Software (Optical Character Recognition)
 Bilder und PDF-Dateien, die nur Bilder als Inhalt haben. Oft werden gescannte Dokumente in einer PDF als Bild gespeichert. Mittels OCR-Software kann die Schrift auf der PDF-Datei extrahiert werden. Die Ergebnisse der OCR-Software ist sehr von der Qualität und Auflösung der PDF-Datei abhängig. 
