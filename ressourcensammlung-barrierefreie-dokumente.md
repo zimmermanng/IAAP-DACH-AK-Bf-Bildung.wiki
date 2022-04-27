@@ -10,6 +10,36 @@ Verantwortlich: Jens, Gottfried
 
 Überblick über verschiedene Anwendungsfälle. Wann ist welches Format geeignet? Auch Best Practices / Pipelines. "Vom analogen zum bf. digitalen Dokument".
 
+Visualle Informationen richtig auszeichnen:
+- UML-Diagramme
+  - [PlantUML](https://plantuml.com/de/)
+- Formeln
+   - LaTeX für mathematische Formeln [Wikibooks LaTeX/Mathematics (englische Seite)](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+   - ChemFig für chemische Formeln [Wikibooks LaTeX/Chemical Graphics (englische Seite)](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+
+- Veröffentlichen von Texten:
+   - HTML, 
+   - EPUB,
+   - PDF, 
+   - Dateiformate von Anwendungen wie doc(x), rtf, ppt(x)
+
+- Pipeline (Definition)
+
+- Kommandozeilentools
+   - pdf2text
+   - popplerUtil
+   - Pandoc
+
+- OCR-Software (Optical Character Recognition)
+Bilder und PDF-Dateien, die nur Bilder als Inhalt haben. Oft werden gescannte Dokumente in einer PDF als Bild gespeichert. Mittels OCR-Software kann die Schrift auf der PDF-Datei extrahiert werden. Die Ergebnisse der OCR-Software ist sehr von der Qualität und Auflösung der PDF-Datei abhängig. 
+    - Software: Omnipage, FineReader (Ist diese Nennung sinnvoll?)
+
+
+
+
+
+
+
 ## Formatspezifische Handreichungen
 
 (Immer am Anfang: Für welche Anwendungsfälle ist das Format geeignet. Ggf. wird das dann später in den Überblicksteil verschoben.)
