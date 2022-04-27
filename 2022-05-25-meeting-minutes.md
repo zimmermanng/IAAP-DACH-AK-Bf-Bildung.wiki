@@ -1,0 +1,13 @@
+Anwesende: 
+
+Entschuldigt: 
+
+## 1. Einleitung
+
+## 2. Issue #3 Barrierefreie Formate in Lernkontexten
+
+## 3. Issue #2 Thema Curriculum
+
+## 4. Abschluss
+
+Nächstes Meeting des AK: Mi 27.07. um 15-17 Uhr
