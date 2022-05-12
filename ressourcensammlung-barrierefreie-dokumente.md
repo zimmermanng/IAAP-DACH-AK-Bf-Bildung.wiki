@@ -20,7 +20,8 @@ Visualle Informationen richtig auszeichnen:
 - Veröffentlichen von Texten:
    - HTML, 
    - EPUB,
-   - PDF, 
+   - PDF,
+   - LaTeX,
    - Dateiformate von Anwendungen wie doc(x), rtf, ppt(x)
 
 - Pipeline (Definition)
