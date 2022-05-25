@@ -1,6 +1,6 @@
 Anwesende: 
 
-Entschuldigt: 
+Entschuldigt: Erdmuthe MeyerzuBexten, Benjamin Tannert, U. Nikolaus, Gerhard Weber
 
 ## 1. Einleitung
 
