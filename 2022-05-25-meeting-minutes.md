@@ -1,4 +1,4 @@
-Anwesende: 
+Anwesende: Nadja Willy, Alexander Pfingstl, Gottfried Zimmermann, Ursula, Andre König, Anne Haage, Ann-Katrin Böhm, Birgit Peboeck, Christin Engel, Daniela de Wall, Steffen Puhl, Uwe Dombeck, Jens Voegler, Jule Günter, Maike Lorenz, Michael Wahl, Nadine Sienel, Oliver Meier, Rebecca Bahr, Richard Powers, Soraya Dierksen, Sven Bittenbinder, Udo Teßmer, Michael Düren
 
 Entschuldigt: Erdmuthe MeyerzuBexten, Benjamin Tannert, U. Nikolaus, Gerhard Weber
 
