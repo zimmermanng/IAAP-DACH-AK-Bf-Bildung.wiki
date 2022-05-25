@@ -8,6 +8,8 @@ Entschuldigt:
 
 ## 3. Issue #2 Thema Curriculum
 
-## 4. Abschluss
+## 4. Issue #7 gitlab-Übersetzung ins Deutsche
+
+## 5. Abschluss
 
 Nächstes Meeting des AK: Mi 27.07. um 15-17 Uhr
