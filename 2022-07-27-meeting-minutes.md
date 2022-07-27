@@ -1,8 +1,6 @@
-Hinweis: Aufgrund technischer Probleme ist das Protokoll sehr knapp.
+Anwesende: Michael Düren, Gottfried Zimmermann, Erdmuthe Meyer zu Bexten, Gianna Scharnberg, Alexander Pfingstl, Uwe Dombeck, Steffen Puhl, Sarah Böhlau, Francis Zinke, Jule Günter, Nadine Auer, Jens Voegler, Nadja Willy, Sven Bittenbinder
 
-Anwesende: Michael Düren
-
-Entschuldigt: Benjamin Tannert, U. Nikolaus, Gerhard Weber
+Entschuldigt: Benjamin Tannert, U. Nikolaus, Gerhard Weber, Birgit Peböck, Maike Lorenz
 
 ## 1. Einleitung
 
@@ -12,7 +10,7 @@ Entschuldigt: Benjamin Tannert, U. Nikolaus, Gerhard Weber
 
 ## 4. Issue #7 gitlab-Übersetzung ins Deutsche
 
-## 5. Issue #8 Barrierefrei lehren
+## 5. Issue #8 BArrierefrei lehren
 
 ## 6. Abschluss
 
