@@ -12,7 +12,7 @@ Entschuldigt: Benjamin Tannert, U. Nikolaus, Gerhard Weber
 
 ## 4. Issue #7 gitlab-Übersetzung ins Deutsche
 
-## 5. Issue #8 BArrierefrei lehren
+## 5. Issue #8 Barrierefrei lehren
 
 ## 6. Abschluss
 
