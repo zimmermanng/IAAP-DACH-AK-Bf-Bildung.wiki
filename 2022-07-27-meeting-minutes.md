@@ -4,7 +4,14 @@ Entschuldigt: Benjamin Tannert, U. Nikolaus, Gerhard Weber, Birgit Peböck, Maik
 
 ## 1. Einleitung
 
+Begrüßungsrunde
+
 ## 2. Issue #3 Barrierefreie Formate in Lernkontexten
+
+- Handreichung ist in Arbeit.
+- Quelldateien unter https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/tree/main/content
+
+Frage nach Barrierefreiheit von kollaborativen Plattformen (z.B. Collabora, OnlyOffice, PowerFolder) mit aufnehmen. Aspekte: Barrierefreiheit der kollaborativen Bearbeitung, Barrierefreiheit des resultierenden Dokuments. Aber eher eine eigene Taskforce "Kollaboratives Editieren in Lernkontexten".
 
 ## 3. Issue #2 Thema Curriculum
 
