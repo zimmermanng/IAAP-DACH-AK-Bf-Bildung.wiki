@@ -17,7 +17,7 @@ Frage nach Barrierefreiheit von kollaborativen Plattformen (z.B. Collabora, Only
 
 ## 4. Issue #7 gitlab-Übersetzung ins Deutsche
 
-## 5. Issue #8 BArrierefrei lehren
+## 5. Issue #8 Zertifikat "Barrierefrei lehren"
 
 ## 6. Abschluss
 
