@@ -1,4 +1,4 @@
-Anwesende: Michael Düren, Gottfried Zimmermann, Erdmuthe Meyer zu Bexten, Gianna Scharnberg, Alexander Pfingstl, Uwe Dombeck, Steffen Puhl, Sarah Böhlau, Francis Zinke, Jule Günter, Nadine Auer, Jens Voegler, Nadja Willy, Sven Bittenbinder
+Anwesende: Michael Düren, Gottfried Zimmermann, Erdmuthe Meyer zu Bexten, Gianna Scharnberg, Alexander Pfingstl, Uwe Dombeck, Steffen Puhl, Sarah Böhlau, Francis Zinke, Jule Günter, Nadine Auer, Jens Voegler, Nadja Willy, Sven Bittenbinder, Michael Johannfunke
 
 Entschuldigt: Benjamin Tannert, U. Nikolaus, Gerhard Weber, Birgit Peböck, Maike Lorenz
 
