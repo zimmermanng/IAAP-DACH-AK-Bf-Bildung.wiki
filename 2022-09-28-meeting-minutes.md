@@ -51,6 +51,14 @@ Zu klären:
 - Wollen wir die Links direkt im Text haben oder als Verweise oder gemischt, je nach Text?
 - Wie soll die Linkliste, sofern es diese im Artikel gibt aussehen? Eine Liste, oder so, wie es bisher der Fall ist?
 
+Weitere Änderungen:
+- Bildbeschreibung
+- Sprachkennzeichnung
+- Inline-Links mit sprechenden Linktexten in den Dokumenten. "Vertiefende Informationen" am Ende eines Dokuments.
+- Autoren-Liste mit themenstrukturierter annotierter Liste im wiss. Format.
+- Finnja und Alexander 
+- "Verfassende Personen" statt "Autoren-Liste"
+
 ## 4. Issue #7 gitlab-Übersetzung ins Deutsche
 
 Wer möchte, kann sich direkt im Open-Source-Projekt an der Übersetzung beteiligen.
