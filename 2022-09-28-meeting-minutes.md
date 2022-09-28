@@ -10,6 +10,36 @@ Begrüßungsrunde
 
 ## 2. Issue #2 Thema Curriculum
 
+Gerhard: Drei Modulbeschreibungen als Beispiel, wie man das Thema Digitale Barrierefreiheit integrieren kann. Gerhard wird das der Gruppe zur Verfügung stellen. Das geschieht im Hochschulforum Digitalisierung.
+
+Wir wollen dann auch noch herausarbeiten:
+- Arten von Curricula
+- Kompetenzen, die wir vermitteln wollen
+
+Wir müssen zwischen den verschiedenen Studiengängen unterscheiden. Es gibt so viele -Informatiken. Lässt sich ein Grundlagenmodul dazu formulieren?
+
+Ein Modul sollte mehrere Studiengänge abdecken. WCAG z.B. gehört in die allgemeine MCI-Vorlesung. Spezielle Themen zu eLearning gehört in die Lehrinformatik. Ein ganzes Modul ist recht grobkörnig - wir brauchen auch Teilmodule, die man zusammenbauen kann.
+
+Sarah: Blended-Learning-Seminar wird in Bayern (Bamberg & Augsburg) erstellt zum Thema. Sensibilisierung und praktische Anwendung als zwei große separate Themen. 
+
+Nadja: Checkliste für barrierefreie Formate an der Uni Bremen. Teile u.a.: Rechte und Pflichten als Thema einbauen, Sensibilisierung.
+
+Große Frage: Wie schaffen wir es, die Kompetenzen zu definieren auf einer Ebene, so dass man sie in beliebige Module integrieren kann?
+
+Je kleiner wir die Themen zerstückeln, desto flexibler kann das Material eingesetzt werden. Aber es wird auch schwieriger für Dozenten, die Teile zusammenzubauen. Wir müssen die richtige Balance finden. 
+
+Das Gesamtpaket, ein Modul für einen Studiengang zu beschreiben, ist nicht so schnell zu erreichen. Wie können wir hier schnell vorankommen? Wir brauchen qualifizierte Studienabgänger möglichst schon in 2025. Aber es ist noch ein langer Weg. Es gibt keine Patentlösung.
+
+Wie machen wir hier weiter?
+- Beispielhafte Modulbeschreibungen sammeln und analysieren
+- Auch US-amerikanische und britische Universitäten untersuchen
+- Beschreibung des Status Quo
+- Bibliothek von wiederverwendbaren Materialien?
+
+Sollen wir eine offene Sammlung von Materialien anlegen?
+
+Gottfried wird den TRAINomat in der nächsten Sitzung vorstellen.
+
 ## 3. Issue #3 Barrierefreie Formate in Lernkontexten
 
 - Quelldateien unter https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/tree/main/content
