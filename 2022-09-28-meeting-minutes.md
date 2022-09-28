@@ -2,6 +2,8 @@ Anwesende:
 
 Entschuldigt: Steffen, Jens
 
+Meeting-Raum: https://zoom.us/j/7744726127?pwd=cVdZYWpEdmoyUENFS3NYb2U0b2didz09
+
 ## 1. Einleitung
 
 Begrüßungsrunde
