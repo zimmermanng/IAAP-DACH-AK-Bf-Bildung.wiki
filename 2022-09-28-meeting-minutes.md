@@ -63,6 +63,8 @@ Weitere Änderungen:
 
 Wer möchte, kann sich direkt im Open-Source-Projekt an der Übersetzung beteiligen.
 
+Issue schließen.
+
 ## 5. Issue #8 Zertifikat "Barrierefrei lehren"
 
 Von der letzten Sitzung: Mit aufnehmen: 
@@ -70,11 +72,36 @@ Von der letzten Sitzung: Mit aufnehmen:
 - Hilfen für Lehrende, um bürokratische Hürden zu überwinden (z.B. Behindertenbeauftragte, Servicestellen kontaktieren)
 - Zielgruppe auch: Anbietende für hochschuldidaktische Maßnahmen.
 
+Laura Eppler und Kira Frankenfeld stellen sich vor. Sie werden als Bachelorthesis das Zertifikat mit entwickeln, wobei sie sich die Themen aufteilen. 
+
+Plan:
+- Laura und Kira entwickeln eine Auswahl an Themen, basierend auf Recherchen.
+- Die Betreuenden nehmen eine Vorauswahl an Themen vor.
+- Die Themen werden als Kompetenzen beschrieben, mit Lernaufwänden
+- Der AK Barrierefreiheit in der Bildung stimmt in einem Workshop darüber ab, welche Kompetenzen am relevantesten sind
+- Laura und Kira entwickeln Lernmaterialien und Prüfungsfragen für die qualifizierten Themen.
+
+Input:
+- Es gibt an vielen Hochschulen Handreichungen zu diesem Thema. Wer einen Hinweis dazu hat, bitte auf dem Ticket #8 vermerken.
+- Das Zertifikat kann nur den Foundation Level abdecken.
+
 ## 6. Issue #9 Kollaboratives Editieren in Lernkontexten
 
 Von der letzten Sitzung: Frage nach Barrierefreiheit von kollaborativen Plattformen (z.B. Collabora, OnlyOffice, PowerFolder). Aspekte: Barrierefreiheit der kollaborativen Bearbeitung, Barrierefreiheit des resultierenden Dokuments. Eher eine eigene Taskforce "Kollaboratives Editieren in Lernkontexten".
 
-## 7. Abschluss
+Gerhard: Umfrage zur Verwendung solcher Plattformen. 
+
+Francis: OnlyOffice mit Screenreader funktioniert nicht.
+
+Wir halten dieses Ticket mal auf der Warteliste, ohne eine aktive Taskforce.
+
+## 7. Sonstiges
+
+André: Das neue Prüftool des BIK BITV-Selbstbewertungstest ist nicht barrierefrei. Wer hat Erfahrungen damit?
+
+Francis macht das mit einer Exceltabelle.
+
+## 8. Abschluss
 
 Nächstes Meeting des AK: 23.11.2022 um 15-17 Uhr
 
