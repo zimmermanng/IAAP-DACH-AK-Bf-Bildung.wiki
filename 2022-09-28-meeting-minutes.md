@@ -16,6 +16,11 @@ Begrüßungsrunde
 - Entwurfsversion ist online: https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext
 - Genehmigungen von IAAP-DACH, BFIT-Bund und BMAS stehen aus
 
+Zu klären:
+- Egal ob wir die Links im Text haben oder nicht, soll es immer einen Ressourcen-Teil geben, wo alle Links des Artikels noch mal auftauchen?
+- Wollen wir die Links direkt im Text haben oder als Verweise oder gemischt, je nach Text?
+- Wie soll die Linkliste, sofern es diese im Artikel gibt aussehen? Eine Liste, oder so, wie es bisher der Fall ist?
+
 ## 4. Issue #7 gitlab-Übersetzung ins Deutsche
 
 Wer möchte, kann sich direkt im Open-Source-Projekt an der Übersetzung beteiligen.
