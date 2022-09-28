@@ -1,6 +1,6 @@
-Anwesende: 
+Anwesende: Nadja, Sven, Birgit, Sarah, Finnja, Francis, Gerhard, Alexander, Michael W., Uwe, Udo, Michael D., André, Erdmuthe, Josef, Maike, Jule, Lucas, Kira, Laura, Martin
 
-Entschuldigt: Steffen, Jens
+Entschuldigt: Steffen, Jens, Christina
 
 Meeting-Raum: https://zoom.us/j/7744726127?pwd=cVdZYWpEdmoyUENFS3NYb2U0b2didz09
 
