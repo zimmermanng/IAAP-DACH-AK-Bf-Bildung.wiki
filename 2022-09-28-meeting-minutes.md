@@ -34,3 +34,6 @@ Von der letzten Sitzung: Frage nach Barrierefreiheit von kollaborativen Plattfor
 ## 7. Abschluss
 
 Nächstes Meeting des AK: 23.11.2022 um 15-17 Uhr
+
+Themensammlung für zukünftige Sitzungen:
+- Projektbörse für Drittmittelanträge?
