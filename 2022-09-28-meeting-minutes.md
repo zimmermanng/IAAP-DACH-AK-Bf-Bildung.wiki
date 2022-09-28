@@ -2,11 +2,7 @@ Anwesende: Nadja, Sven, Birgit, Sarah, Finnja, Francis, Gerhard, Alexander, Mich
 
 Entschuldigt: Steffen, Jens, Christina
 
-Meeting-Raum: https://zoom.us/j/7744726127?pwd=cVdZYWpEdmoyUENFS3NYb2U0b2didz09
-
 ## 1. Einleitung
-
-Begrüßungsrunde
 
 ## 2. Issue #2 Thema Curriculum
 
@@ -51,13 +47,17 @@ Zu klären:
 - Wollen wir die Links direkt im Text haben oder als Verweise oder gemischt, je nach Text?
 - Wie soll die Linkliste, sofern es diese im Artikel gibt aussehen? Eine Liste, oder so, wie es bisher der Fall ist?
 
+Entscheidung dazu: 
+- In den Abschnitten die Links inline einfügen, mit Linktexten. Am Ende optional ein Abschnitt "Vertiefende Informationen" mit eine Liste von Links mit Linktexten.
+- Im Anhang "Verfassende Personen" eine annotierte Linkliste im wissenschaftlichen Format (d.h. Autor, Jahr, Titel, URL im Klartext).
+
 Weitere Änderungen:
-- Bildbeschreibung
-- Sprachkennzeichnung
-- Inline-Links mit sprechenden Linktexten in den Dokumenten. "Vertiefende Informationen" am Ende eines Dokuments.
-- Autoren-Liste mit themenstrukturierter annotierter Liste im wiss. Format.
-- Finnja und Alexander 
-- "Verfassende Personen" statt "Autoren-Liste"
+- Anhang "Verfassende Personen" statt "Autoren-Liste"
+- Hinweis zu Bildbeschreibungen (Francis kümmert sich darum)
+- Sprachkennzeichnung (Francis kümmert sich darum)
+- Darstellung von Links im Dokument vereintlichen, inkl. Linkliste als Anhang (Finnja und Alexander kümmern sich darum)
+
+Zum Thema Beschreibung von Abbildungen könnte eine eigene Handreichung entwickelt werden. Als Issue #10 angelegt.
 
 ## 4. Issue #7 gitlab-Übersetzung ins Deutsche
 
@@ -107,3 +107,4 @@ Nächstes Meeting des AK: 23.11.2022 um 15-17 Uhr
 
 Themensammlung für zukünftige Sitzungen:
 - Projektbörse für Drittmittelanträge?
+- Sollen wir eine offene Sammlung von Materialien anlegen?
