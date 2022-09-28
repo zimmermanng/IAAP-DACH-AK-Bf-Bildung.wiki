@@ -1,6 +1,6 @@
 Anwesende: 
 
-Entschuldigt: Steffen Puhl
+Entschuldigt: Steffen, Jens
 
 ## 1.
 
