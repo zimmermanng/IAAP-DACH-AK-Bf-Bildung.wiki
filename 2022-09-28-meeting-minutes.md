@@ -1,6 +1,6 @@
 Anwesende: Nadja, Sven, Birgit, Sarah, Finnja, Francis, Gerhard, Alexander, Michael W., Uwe, Udo, Michael D., André, Erdmuthe, Josef, Maike, Jule, Lucas, Kira, Laura, Martin
 
-Entschuldigt: Steffen, Jens, Christina
+Entschuldigt: Steffen, Jens, Christina, Luisa
 
 ## 1. Einleitung
 
