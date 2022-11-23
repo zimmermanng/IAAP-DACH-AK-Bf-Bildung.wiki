@@ -30,7 +30,7 @@ Weiterer Plan:
 - Issues in der Taskforce behandeln.
 - Im Nachgang den Vorschlag für die öffentliche Version an BFIT-Bund-Ausschuss / BMAS und IAAP-DACH Beirat & AK Bf. in der Bildung zur Freigabe. Wochenfrist.
 
-Termin für TF?
+Termin für TF: Mi 7.12.2022 um 09.00-10.00 Uhr.
 
 ## 5. Issue #8 Zertifikat "Barrierefrei lehren"
 
@@ -38,7 +38,7 @@ Termin für Workshop 1 zur Auswahl der Themen: Di. 6.12. um 08.00-09.30 Uhr.
 
 ## 6. Issue #9 Kollaboratives Editieren in Lernkontexten
 
-Es wäre gut, eine Handreichung zu erstellen zum Thema von Editier-Plattformen wie Google Docs, OnlyOffice, SharePoint, etc. 
+Es wäre gut, eine Handreichung zu erstellen zum Thema Editier-Plattformen wie Google Docs, OnlyOffice, SharePoint, etc. 
 
 Offene Fragen:
 - Gibt es Personen, die in einer solchen TF mitarbeiten würden?
@@ -62,7 +62,7 @@ Feedback:
 - EGov-Campus von Hessen, [Modul "Digitale Barrierefreiheit - Teilhabe für alle"](https://egov-campus.org/courses/barrierefreiheit_hsb_2022-1). Zurzeit im Probebetrieb. Könnte als Ressource im TRAINomat auftauchen.
 - Neues EU-Projekt AccessibleEU soll 2023 initiiert werden (Ausschreibung der Europäischen Kommission) - Relevanz?
 
-Gottfried legt dazu ein Issue an.
+Gottfried legt dazu ein Issue an: Issue #11.
 
 ## 7. Sonstiges
 
