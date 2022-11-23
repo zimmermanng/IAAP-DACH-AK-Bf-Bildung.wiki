@@ -70,6 +70,11 @@ Estefania (HFD) stellt einen Leitfaden des Hochschulforum Digitalisierung vor. [
 
 Erdmuthe stellt vor: Leitfaden aus der Zeitschrift "Blind - sehbehindert". Wird noch zur Verfügung gestellt.
 
+IAAP-DACH Termine im Dez. 2022:
+- 2022-11-24 15:00–16:30 IAAP EU: [Europa auf dem Weg zum Vorreiter für digitale Barrierefreiheit](https://iaap-dach.org/veranstaltungen/veranstaltungen-leser/iaap-eu-europa-auf-dem-weg-zum-vorreiter-fuer-digitale-barrierefreiheit.html)
+- 2022-12-01 [IAAP D-A-CH Frühstücksrunde Dezember 2022](https://iaap-dach.org/veranstaltungen/veranstaltungen-leser/iaap-d-a-ch-fruehstuecksrunde-dezember-2022.html)
+- 2022-12-08 15:00 [Online-Shopping für Alle: Tipps und Tricks für barrierefreie Online-Shops](https://iaap-dach.org/veranstaltungen/veranstaltungen-leser/online-seminar-online-shopping-fuer-alle-tipps-und-tricks-fuer-barrierefreie-online-shops.html)
+
 ## 8. Abschluss
 
 Nächste Meetings des AK: 
