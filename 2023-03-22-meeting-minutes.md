@@ -1,4 +1,4 @@
-Anwesende: Michael, Gottfried, Alexander, 
+Anwesende: Michael, Gottfried, Estefania Velasquez, Birgit Peböck, Finnja Lüttmann, Sven Bittenbinder, Uwe Dombeck, Julia Lindenberg, Francis Zinke, Maike Lorenz, Oliver Meier, Rich Powers, Steffen Puhl, Erdmuthe Meyer zu Bexten
 
 Entschuldigt: 
 
@@ -7,6 +7,7 @@ Entschuldigt:
 Alle stellen sich vor.
 
 ## 2. Vorstellung der neuen W3C WAI Curricula
+Link: (https://www.w3.org/WAI/curricula/)
 
 ## 3. Webinar Planung Vorstellung Handreichung „Barrierefreie Dokumente im Lernkontext“
 
