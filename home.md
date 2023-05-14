@@ -38,6 +38,7 @@ Die folgende Liste der Themenbereiche spiegelt nur den aktuellen Stand wider und
 ## Meetings und Protokolle
 
 In chronologisch absteigender Reihenfolge:
+- [2023-05-24 Sitzung](2023-05-24-meeting-minutes)
 - [2023-03-22 Sitzung](2023-03-22-meeting-minutes)
 - [2022-11-23 Sitzung](2022-11-23-meeting-minutes)
 - [2022-09-28 Sitzung](2022-09-28-meeting-minutes)
