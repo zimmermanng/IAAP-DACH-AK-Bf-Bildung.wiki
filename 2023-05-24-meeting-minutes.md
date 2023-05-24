@@ -1,4 +1,4 @@
-Anwesende: TBD
+Anwesende: Steffen Puhl, Gottfried Zimmermann, Uwe Dombeck, Maike Lorenz, Sonja Grimminger, Sven Bittenbinder
 
 
 ## 1. Einleitung
