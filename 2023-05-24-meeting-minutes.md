@@ -45,7 +45,7 @@ Kurzfristige Änderungen (Bugfix V1.2):
   - PowerPoint (Uwe) 
 - Deadline: 2023-06-30, dann Verabschiedung durch IAAP-DACH Beirat, BFIT-Bund Ausschuss, und BMAS (möglichst per Umlage). Liste mit inhaltlichen Änderungen.
 
-!! Gottfried: Issue anlegen und Autorinnen und Autoren benachrichtigen
+!! Gottfried: Issue fortsetzen und Autorinnen und Autoren benachrichtigen
 
 Version 1.3
 - Neues Kapitel zum Thema Auswahl von Tools (Alexander, Birgit, Uwe, Sanja)
