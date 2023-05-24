@@ -57,25 +57,42 @@ Version 1.3
 
 ## 3. Issue #8 Zertifikat "Barrierefrei lehren" (Status)
 
-ToDo
+- Projekt SHUFFLE
+- Am Online-Kurs wird noch gearbeitet
+- Bis Ende Juli: Online-Kurs zum Feedback bereit
+- Gegen Ende 2023: Pilotphase für Zertifizierungen, Prüfungen an Hochschulen?
 
 ## 4. Issue #2 Thema Curriculum (Status)
 
-Mitarbeitende gesucht
+- Leitfaden des HFD enthält 3 Modulvorschläge (Abschnitt 6.2).
+- GI Fachgruppe Medieninformatik gibt "Referenz-Curriculum" heraus, aber nicht detailliert in Bezug auf Bf.
+- Könnte Teil der Akkreditierung sein bei der Bewertung von Studiengängen. Anspruch der Berufspraxis.
 
-## 6. Sonstiges
+Vorschlag: Wiki aufbauen mit Modulen und Best-Practice-Beispielen ("Unterrichtsszenarien").
+- Aufbauend auf dem HFD-Leitfaden
+- Ähnlich wie ISAR-Projekt Dortmund
+- Es gibt schon manche Materialien dazu - zusammensuchen
+  - ACCESS@KIT macht schon Informatik in der Lehrerbildung (Thorsten Schwarz)
+- Mehr Beteiligte gesucht - bei Gerhard melden. Gerhard kann erst ab August diese Sache fortsetzen.
+- Vorschlag: Workshop bei der GI-Tagung dazu veranstalten (in 2024 dann)
+
+## 5. Sonstiges
 
 Link zur öffentlichen Seite des AK Barrierefreiheit in der Bildung: (https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung)
 
 IAAP D-A-CH Termine im Q2/Q3 2023:
 
+* [IAAP D-A-CH Online-Seminar: Weiterentwicklung der EN 301 549](https://iaap-dach.org/veranstaltungen/veranstaltungen-leser/weiterentwicklung-der-en-301-549.html)
 * 2023-06-01 08:00 [IAAP D-A-CH Frühstücksrunde Juni 2023](https://iaap-dach.org/veranstaltungen/veranstaltungen-leser/iaap-d-a-ch-fruehstuecksrunde-juni-2023.html)
 
-## 8. Abschluss
+Weitere Termine:
+* [Workshop at “Mensch und Computer” Conference 2023](https://autark.inf.tu-dresden.de/en/mensch-und-computer-conference-2023/) am 4.09.2023. Einreichungen bis 12.06.2023.
+* [Praxisbasierte Ansätze zur Erfüllung der Anforderungen an Barrierefreiheit](https://ws-a11y-muc2023.wineme.wiwi.uni-siegen.de/) am 3.09.2023. Einreichungen bis 16.06.2023.
+
+## 6. Abschluss
 
 Nächste Meetings des AK:
 
-* Mi 2023-05-24 AK-Sitzung um 15.00-17.00 Uhr
 * Mi 2023-07-26 AK-Sitzung um 15.00-17.00 Uhr
 * Mi 2023-09-27 AK-Sitzung um 15.00-17.00 Uhr
 * Mi 2023-11-22 AK-Sitzung um 15.00-17.00 Uhr
