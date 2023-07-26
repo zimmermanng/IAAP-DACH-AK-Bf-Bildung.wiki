@@ -1,6 +1,8 @@
-Anwesend: 
+Anwesend: Steffen, Anja, Julia L., Nadja, Richard, Nadine, Julia U., Christina, Uwe, Sinem Malgac
 
-Entschuldigt: 
+Neues Mitglied Anja Ziemer: Zentralbibliothek der Medizin in Köln (ZBW), hat Apache FOP erfolgreich zur Generierung von PDF/UA eingesetzt. Folien dazu.
+
+Entschuldigt: Michael D., Michael W., Alexander
 
 ## 1. Weiterentwicklung Handreichung barrierefreie Dokumente
 
@@ -14,6 +16,11 @@ Ticket für V1.2: [Handreichung V1.2: Barrierefreie Dokumente in Lernkontexten](
 Offene Frage: Ist der Titel gut gewählt: Es geht um Dokumente im Alltag am Arbeitsplatz
 
 ## 2. Vorschau Version 1.3
+
+Anja stellt ihre Pipeline mit Apache FOP vor: 
+- Veröffentlichung meiner Präsentation bei der 111. BiblioCon in Hannover
+- [Link zur Übersicht](https://opus4.kobv.de/opus4-bib-info/solrsearch/index/search/searchtype/collection/id/17536)
+- [Oder auch konkret](https://opus4.kobv.de/opus4-bib-info/solrsearch/index/search/searchtype/collection/id/17536/start/0/rows/20/facetNumber_author_facet/all/author_facetfq/Ziemer%2C+Anja)
 
 Ticket für V1.3: [Handreichung V1.3: Barrierefreie Dokumente in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/issues/16)
 
