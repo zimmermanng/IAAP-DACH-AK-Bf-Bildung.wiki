@@ -55,7 +55,7 @@ Ticket: [Bildbeschreibungen im Lernkontext](https://gitlab.bf-hdm.de/iaap-dach/b
 Link zur öffentlichen Seite des AK Barrierefreiheit in der Bildung: (https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung)
 
 Termine:
-* [Accessible EU Workshop zur Umsetzung digitaler Barrierefreiheit an Hochschulen]
+* [Accessible EU Workshop zur Umsetzung digitaler Barrierefreiheit an Hochschulen am 29.08.2023 in Paris und online](https://ec.europa.eu/social/main.jsp?langId=en&catId=1612&eventsId=2112&furtherEvents=yes). Achtung: Registrierung vorab erforderlich.
 * MuC 2023: [Praxisbasierte Ansätze zur Erfüllung der Anforderungen an Barrierefreiheit](https://ws-a11y-muc2023.wineme.wiwi.uni-siegen.de/) am 3.09.2023. 
 * MuC 2023: [Workshop at “Mensch und Computer” Conference 2023](https://autark.inf.tu-dresden.de/en/mensch-und-computer-conference-2023/) am 4.09.2023. 
 
