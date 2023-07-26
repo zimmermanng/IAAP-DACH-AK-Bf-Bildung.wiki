@@ -9,11 +9,14 @@ Entschuldigt: Michael D., Michael W., Alexander
 Handreichung: [Barrierefreie Dokumente in Lernkontexten V1.2](https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext/1.2/) 
 - Hinweis: Wenn die Versionsnummer in der URL weggelassen wird, gelangt man automatisch auf die aktuell (genehmigte) Version.
 
-Ticket für Handreichung: [Barrierefreie Formate in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/3)
+Ticket für Handreichung: [Barrierefreie Dokumente in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/3)
 
 Ticket für V1.2: [Handreichung V1.2: Barrierefreie Dokumente in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/issues/15)
 
 Offene Frage: Ist der Titel gut gewählt: Es geht um Dokumente im Alltag am Arbeitsplatz
+- Vorschläge: 
+  - "Barrierefreie Dokumente"
+  - "Barrierefreie Dokumente: Tools, Richtlinien, Erstellungsprozesse"
 
 ## 2. Vorschau Version 1.3
 
