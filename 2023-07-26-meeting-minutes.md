@@ -52,6 +52,7 @@ Issue 2 sucht Verstärkung
 ## 5. Issue #10 Taskforce Bildbeschreibungen 
 
 Ticket: [Bildbeschreibungen im Lernkontext](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/10)
+- Ticket geschlossen. Geht in V1.3 auf.
 
 ## 6. Abschluss
 
