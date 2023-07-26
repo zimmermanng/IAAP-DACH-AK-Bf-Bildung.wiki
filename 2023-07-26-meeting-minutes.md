@@ -1,6 +1,6 @@
 Anwesend: Steffen, Anja, Julia L., Nadja, Richard, Nadine, Julia U., Christina, Uwe, Sinem Malgac
 
-Neues Mitglied Anja Ziemer: Zentralbibliothek der Medizin in Köln (ZBW), hat Apache FOP erfolgreich zur Generierung von PDF/UA eingesetzt. Folien dazu.
+Willkommen, neue Mitglieder: Anja Ziemer, Sinem Malgac 
 
 Entschuldigt: Michael D., Michael W., Alexander
 
@@ -13,7 +13,7 @@ Ticket für Handreichung: [Barrierefreie Dokumente in Lernkontexten](https://git
 
 Ticket für V1.2: [Handreichung V1.2: Barrierefreie Dokumente in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/issues/15)
 
-Offene Frage: Ist der Titel gut gewählt: Es geht um Dokumente im Alltag am Arbeitsplatz
+Offene Frage: Ist der Titel gut gewählt? Es geht um Dokumente im Alltag am Arbeitsplatz
 - Vorschläge: 
   - "Barrierefreie Dokumente"
   - "Barrierefreie Dokumente: Tools, Richtlinien, Erstellungsprozesse"
@@ -27,15 +27,11 @@ Anja stellt ihre Pipeline mit Apache FOP vor:
 
 Ticket für V1.3: [Handreichung V1.3: Barrierefreie Dokumente in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/issues/16)
 
-- Checkliste für Excel
-- Shuffle Listen in die vorhandenen Texte einpflegen
-- Editor Zeitraum soll Mitte Oktober 2023 enden
-- Danach Review & QS bis Ende Oktober 2023
-- Freigabe durch Gremien ab Mitte November geplant
-
 Weiteres Ticket: [Checklisten vom Landeskompetenzzentrum für barrierefreie IT Hessen](https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/issues/12)
 
 ## 3. Issue #8 Zertifikat "Barrierefrei lehren" (Status)
+
+[Ticket](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/8)
 
 Projekt SHUFFLE
 - Letzte Änderungen am Online-Kurs 
