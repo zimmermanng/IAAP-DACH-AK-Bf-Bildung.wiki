@@ -1,6 +1,6 @@
-Anwesend: Alexander, Michael, Birgit, Gottfried, Sven, Uwe, Nadja, Erdmuthe, Daniela, Anja, Oliver, Maile
+Anwesend: Alexander, Michael, Birgit, Gottfried, Sven, Uwe, Nadja, Erdmuthe, Daniela, Anja, Oliver, Maike, Anna, Bea, Gerhard, Udo
 
-## 1\. Staus Handreichung barrierefreie Dokumente Version 1.3
+## 1\. Status Handreichung barrierefreie Dokumente Version 1.3
 
 Handreichung: [Barrierefreie Dokumente in Lernkontexten V1.3](https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext/1.3/)
 
@@ -9,6 +9,7 @@ Danach Review & QS bis Ende Oktober 2023
 Freigabe durch Gremien ab Mitte November geplant
 
 * Hinweis: Wenn die Versionsnummer in der URL weggelassen wird, gelangt man automatisch auf die aktuell (genehmigte) Version.
+* Sensible Informationen können über entsprechende geschützte Kommentare vorab zur Verfügung gestellt werden
 
 ## 2\. Issue #8 Zertifikat "Barrierefrei lehren" (Status)
 
@@ -19,6 +20,8 @@ Projekt SHUFFLE
 * Letzte Änderungen am Online-Kurs
 * Bis September: Online-Kurs zum Feedback bereit
 * Gegen Ende 2023: Pilotphase für Zertifizierungen, Prüfungen an Hochschulen?
+
+
 
 ## 3\. Issue #2 Thema Curriculum (Status)
 
