@@ -20,9 +20,7 @@ Sammlung 1.4 ist über Issue's eröffnet
 
 * Letzte Änderungen am Online-Kurs
 * Bis September: Online-Kurs zum Feedback bereit
-* Gegen Ende 2023: Pilotphase für Zertifizierungen, Prüfungen an Hochschulen?
-
-
+* Gegen Ende 2023: Pilotphase für Zertifizierungen ev. Start in BaWü, Prüfungen an Hochschulen?
 
 ## 3\. Issue #2 Thema Curriculum (Status)
 
@@ -30,15 +28,7 @@ Ticket: [Thema Curriculum](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrier
 
 Issue 2 sucht Verstärkung
 
-* Rich macht mit
-
-## 5\. Issue #10 Taskforce Bildbeschreibungen
-
-Ticket: [Bildbeschreibungen im Lernkontext](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/10)
-
-* Ticket geschlossen. Geht in V1.3 auf.
-
-## 6\. Abschluss
+## 4\. Abschluss
 
 Link zur öffentlichen Seite des AK Barrierefreiheit in der Bildung: (https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung)
 
