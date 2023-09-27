@@ -3,6 +3,7 @@ Anwesend: Alexander, Michael, Birgit, Gottfried, Sven, Uwe, Nadja, Erdmuthe, Dan
 ## 1\. Status Handreichung barrierefreie Dokumente Version 1.3
 
 Handreichung: [Barrierefreie Dokumente in Lernkontexten V1.3](https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext/1.3/)
+Kapitel Apache-FOP wurde vorgestellt
 
 Editor Zeitraum endet Mitte Oktober 2023 
 Danach Review & QS bis Ende Oktober 2023
@@ -11,11 +12,11 @@ Freigabe durch Gremien ab Mitte November geplant
 * Hinweis: Wenn die Versionsnummer in der URL weggelassen wird, gelangt man automatisch auf die aktuell (genehmigte) Version.
 * Sensible Informationen können über entsprechende geschützte Kommentare vorab zur Verfügung gestellt werden
 
+Sammlung 1.4 ist über Issue's eröffnet
+
 ## 2\. Issue #8 Zertifikat "Barrierefrei lehren" (Status)
 
 [Ticket](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/8)
-
-Projekt SHUFFLE
 
 * Letzte Änderungen am Online-Kurs
 * Bis September: Online-Kurs zum Feedback bereit
