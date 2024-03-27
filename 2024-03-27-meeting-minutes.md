@@ -1,4 +1,4 @@
-Anwesend: Michael Düren, Gottfried Zimmermann, Steffen Puhl, Xenia Rechner, Sarah Zurek, Thorsten Schwarz, Rich Powers, Michael Wahl, Anja Ziemer, Martina Tietze, Sven Bittenbinder, Uwe Dombeck
+Anwesend: Michael Düren, Gottfried Zimmermann, Steffen Puhl, Xenia Rechner, Sarah Zurek, Thorsten Schwarz, Rich Powers, Michael Wahl, Anja Ziemer, Martina Tietze, Sven Bittenbinder, Uwe Dombeck, Gerhard Weber
 
 ## Vorstellungsrunde
 
