@@ -1,4 +1,10 @@
-Anwesend: 
+Anwesend: Michael D., Gottfried, Steffen, Xenia Rechner, Sarah Zurek, Thorsten, Rich, Michael W., Anja Ziemer, Martina Tietze, Sven, Uwe
+
+## Vorstellungsrunde
+
+## Anstehende Events
+- 6. Workshop zu barrierefreien Dokumenten am 26.-27.04.2024 am KIT in Karlsruhe. https://www.conferences.uni-hamburg.de/event/439/overview
+- Austauschforum Digitale Barrierefreiheit am 2.9.2024 bei der MuC in Karlsruhe. Einreichungen: https://forms.gle/3JoPfi7CAktbCmea7
 
 ## Barrierefreie Dokumente Version 1.4 (Alexander)
 - [V1.4 Planung](https://gitlab.bf-hdm.de/iaap-dach/bildung/handreichung-dokumente/-/issues/33)
