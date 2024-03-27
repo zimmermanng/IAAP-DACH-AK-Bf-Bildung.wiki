@@ -39,5 +39,7 @@ Vertagt.
 
 ## Sonstiges
 
-Nächster Termin: 22.05.2024? (in den Pfingstferien)
+Nächste Termine: 
+- 24.04.2024 um 15-17 Uhr: BFIT-Bund AG12
+- 22.05.2024 um 15-17 Uhr: IAAP-DACH AK Bf-Bildung (trotz Pfingstferien)
 
