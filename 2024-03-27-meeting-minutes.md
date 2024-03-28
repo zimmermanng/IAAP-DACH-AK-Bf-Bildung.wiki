@@ -20,7 +20,6 @@ Arbeitssitzung der Autor(innen): Do. 4.4. 11.00-11.30 Uhr
 - [V1.4 Wissenschaftliche Publikationen barrierefrei veröffentlichen](http://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/12)
 - Veranstaltung machen mit eingeladenen Verlagen und Wissenschaftlern
 - Wer möchte mitmachen?
-- Thema auf der März Sitzung
 
 Vertagt.
 
