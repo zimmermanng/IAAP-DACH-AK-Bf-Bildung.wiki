@@ -4,7 +4,7 @@ Tickets: https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/
 
 ## Top 5: Knowledge Badge "Barrierefrei Lehren"
 
-[Konzept für KB-BFL](https://docs.google.com/document/d/1VNT7Si78L5nVHQv1kbXyehUKwSAMIhxSi9bwdRjkiyw/edit#heading=h.12rz5g5ymt52)
+[Konzept für KB-BFL V2](https://docs.google.com/document/d/1VNT7Si78L5nVHQv1kbXyehUKwSAMIhxSi9bwdRjkiyw/edit#heading=h.12rz5g5ymt52) - vom IAAP-DACH Beirat am 18.07.2024 beschlossen.
 
 Orga-Team: Laura, Anja G., Ann-Katrin, Gottfried, Sven, Uwe - einstimmig beschlossen ohne Gegenstimmen.
 
@@ -24,11 +24,25 @@ Bei LaTeX verändert sich gerade viel, zum Positiven der Barrierefreiheit. Detai
 
 Problem mit EPUB3-Lese-Software. Automatische Übersetzung von E-Books. EPUB3 verwendet XHTML.
 
-## Top 3: Kollaboratives Editieren im Lernkontext
+## Top 3: [Kollaboratives Editieren im Lernkontext](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/9)
 
-## Top 4: Curriculum
+Erst mal MuC-Workshop abwarten.
+
+## Top 4: [Curriculum](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/2)
+
+Thorsten schlägt Curriculum vor auf Basis einer von ihm gehaltenen Master-LV am KIT. 
+- Zielgruppe: Informatik, Wirtschaftsinformatik, Informationstechnik, Mechatronik, Maschinenbau, Lehramt Informatik
+- Ca. 40 Studierende
+- Motivation am Anfang wichtig
+- Thema KI integriert
+- Präsenz-Veranstaltung. Erlebnis wichtig.
  
 ## Top 6: MuC
+
+Empfehlungen:
+- So 1.9. 9.00-12.30 Uhr: [MCI-WS10: Collaborative editing of documents by differently abled users – Sustainable solutions for practice](https://muc2024.mensch-und-computer.de/en/program/workshops/#MCI-WS10_Collaborative_editing_of_documents_by_differently_abled_users_%E2%80%93_Sustainable_solutions_for_practice)
+- So 1.9. 14.00-16.15 Uhr: [MCI-TUT-03: Making Scientific Publications Screenreader Accessible: What, Why, and How?](https://muc2024.mensch-und-computer.de/en/program/tutorials/#MCI-TUT-03_Making_Scientific_Publications_Screenreader_Accessible_What_Why_and_How)
+- Mo 2.9. 11.00-17.30 Uhr: [Austauschforum Digitale Barrierefreiheit](https://barrierefreiheit.hdm-stuttgart.de/2024/07/18/muc24-cfp-austauschforum-digitale-barrierefreiheit/)
 
 ## Top 7: Sonstiges
  
