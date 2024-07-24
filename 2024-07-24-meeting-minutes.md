@@ -18,6 +18,12 @@ Nächste Sitzung Orgateam: Mi 14.08.2024 um 14-16 Uhr.
 
 ## Top 2: [Handreichung Wissenschaftliche Publikationen barrierefrei veröffentlichen](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/12)
 
+Thorsten wird dazu auf der MuC einen Workshop halten: [MCI-TUT-03: Making Scientific Publications Screenreader Accessible: What, Why, and How?](https://muc2024.mensch-und-computer.de/en/program/tutorials/#MCI-TUT-03_Making_Scientific_Publications_Screenreader_Accessible_What_Why_and_How)
+
+Bei LaTeX verändert sich gerade viel, zum Positiven der Barrierefreiheit. Details werden im Workshop behandelt werden.
+
+Problem mit EPUB3-Lese-Software. Automatische Übersetzung von E-Books. EPUB3 verwendet XHTML.
+
 ## Top 3: Kollaboratives Editieren im Lernkontext
 
 ## Top 4: Curriculum
