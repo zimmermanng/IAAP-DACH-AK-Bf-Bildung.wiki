@@ -45,5 +45,17 @@ Empfehlungen:
 - Mo 2.9. 11.00-17.30 Uhr: [Austauschforum Digitale Barrierefreiheit](https://barrierefreiheit.hdm-stuttgart.de/2024/07/18/muc24-cfp-austauschforum-digitale-barrierefreiheit/)
 
 ## Top 7: Sonstiges
- 
-Nächste Sitzung: 25.09.2024
+
+[Netzwerk BIT-inklusiv](https://www.bit-inklusiv.de/das-bit-inklusiv-netzwerk/):
+- [BITV-APP-Test](https://apptest.bit-inklusiv.de/)
+- Demnächst: BITV-PDF-Test
+- Zurzeit in Arbeit: [BITV-Softwaretest](https://www.bit-inklusiv.de/bitv-softwaretest/)
+
+SHUFFLE Reifegradmodell:
+- Erste Version wird zurzeit von Pilothochschulen eingesetzt, Feedback sammeln
+- Öffentliche Version geplant für Okt. 2024
+- Ab Sep. 2024: Anpassung für LMZ BW
+
+Nächste Sitzungen: 
+- Mi 25.09.2024 um 15-17 Uhr (entschuldigt: Michael, Steffen)
+- Mi 27.11.2024 um 15-17 Uhr
