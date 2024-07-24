@@ -59,3 +59,5 @@ SHUFFLE Reifegradmodell:
 Nächste Sitzungen: 
 - Mi 25.09.2024 um 15-17 Uhr (entschuldigt: Michael, Steffen)
 - Mi 27.11.2024 um 15-17 Uhr
+
+Ausblick: IAAP-DACH-A feiert 5 Jahre auf dem IKT-Forum in Linz, 8.-9.06.2025.
