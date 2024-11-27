@@ -1,4 +1,4 @@
-Anwesend: Alexander, Anja Z., Martina, Steffen, Birgit, Make, Thorsten, Sven, Gottfried
+Anwesend: Alexander, Anja Z., Martina, Steffen, Birgit, Make, Thorsten, Sven, Gottfried, Victoria
 
 Tickets: https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues
 
@@ -64,5 +64,10 @@ Sonstiges:
 
 Nächste Sitzungen:
 - BFIT-Bund AG12: Zum ersten Mal am 29.01.2024, dann in allen ungeraden Monaten am 4. Mittwoch
-- In den geraden Monaten jeweils 4. Mittwoch um 15-17 Uhr (Michael, bitte Termine einrichten)
-
+- In den geraden Monaten jeweils 4. Mittwoch um 15-17 Uhr (Michael, bitte Termine einrichten):
+  - 26.02.2025
+  - 23.04.2025
+  - 25.06.2025
+  - Kein Meeting im August
+  - 22.10.2025
+  - Kein Meeting im Dezember
