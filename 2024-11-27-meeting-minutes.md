@@ -1,8 +1,14 @@
-Anwesend: 
+Anwesend: Alexander, Anja Z., Martina, Steffen, Birgit, Make, Thorsten, Sven, Gottfried
 
 Tickets: https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues
 
 ## Top 1: [Handreichung Barrierefreie Formate in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/3)
+
+- Version 1.5 wird zurzeit erstellt. 
+- 09.12.2024 Autorenteam trifft sich. Josephine Schwebler noch hinzugestoßen.
+- Komplexe Tabellen
+- Ziel: Schriftlicher Beschluss bei IAAP-DACH und BFIT-Bund Ausschuss im Frühjahr 2025.
+- gitlab-Umzug: Neues gitlab ab Januar - neue Accounts.
 
 ## Top 2: [Handreichung Wissenschaftliche Publikationen barrierefrei veröffentlichen](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/12)
 
@@ -27,11 +33,14 @@ Orga-Team: Bisher Laura, Anja G., Ann-Katrin, Gottfried, Sven, Uwe. Michael Joha
 
 Prüfungsfenster vierteljährlich?
 
-## Top 6: Termine
+## Top 6: Termine & Sonstiges/Infos
 
-2024-09-01: Austauschforum Digitale Barrierefreiheit auf der MuC 2025 in Chemnitz
+Sonstiges:
+- 12.-13.05. Inklusionstage Berlin
+- IAAP-DACH-A feiert 5 Jahre auf dem IKT-Forum in Linz, 8.-9.07.2025.
+- 01.09.2025: Austauschforum Digitale Barrierefreiheit auf der MuC 2025 in Chemnitz
 
 Nächste Sitzungen: 
-- 
+- In den geraden Monaten jeweils 4. Mittwoch um 15-17 Uhr
 
-Ausblick: IAAP-DACH-A feiert 5 Jahre auf dem IKT-Forum in Linz, 8.-9.06.2025.
+MuC 2025 in Chemnitz: Austauschforum Digitale Barrierefreiheit mit Diskussion über Gebärdensprachavatare. Idee: Ralph Raule, Präsident Deutscher Gehörlosenbund, anfragen. Katja Fischer, Verband der tauben Dolmetscherinnen.
