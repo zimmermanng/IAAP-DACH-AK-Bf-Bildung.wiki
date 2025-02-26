@@ -4,7 +4,7 @@ Entschuldigt: Victoria, Gerhard, Xenia, Jacqueline
 
 [Tickets des AK](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues)
 
-TOP 0: Austausch zu Strategien zur Bf. an Hochschulen
+## TOP 0: Austausch zu Strategien zur Bf. an Hochschulen
 
 - Gleichstellung (HdM Stuttgart)
 - Servicebüro Inklusion (Uni Siegen)
