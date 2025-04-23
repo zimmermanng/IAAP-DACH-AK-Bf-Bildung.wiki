@@ -2,7 +2,7 @@ Anwesend: Steffen, Gottfried, Jacquelin, Nadine, Sven, Thorsten, Uwe, Gerhard, M
 
 Entschuldigt: Victoria, Dina, Sharon, Susanne, Anja Z., Xenia
 
-[Tickets des AK](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues)
+[Tickets des AK-Bf-Bildung](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues)
 
 ## Top 1: [Handreichung Barrierefreie Formate in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/3)
 
@@ -15,13 +15,10 @@ Entschuldigt: Victoria, Dina, Sharon, Susanne, Anja Z., Xenia
 - Beiträge vom Austauschforum 2024 in GI-Bibliothek sind nicht getaggte PDF-Dokumente.
 - Wer könnte in einer TF mitmachen? Sven kann mal anfangen.
 
-- Uni Hamburg: Open-Access-Fonds: Förderlinien haben barrierefreie Publikation als Kriterium
-- Personalisierte Schulbücher fallen unter das BFSG
-
 ## Top 3: [Kollaboratives Editieren im Lernkontext](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/9)
 
 - Sven ist noch dran, die Workshop-Beiträge zusammenzufassen, evtl. Eingliederung in Dokumente-Handreichung
-- Gerhard hat ein Paper über kollaborative Unterrichtsmethoden verfasst.
+- Gerhard hat ein Paper über kollaborative Unterrichtsmethoden verfasst (enthält einen Abschnitt zum Thema "kollaboratives Schreiben"): Branig, M., Engel, C., Schmalfuß-Schwarz, J., Müller, E. F., & Weber, G. (2021, September). Where are we with inclusive digital further education? Accessibility through digitalization. In International Conference on Interactive Collaborative Learning (pp. 21-33). Cham: Springer International Publishing. https://link.springer.com/chapter/10.1007/978-3-030-93904-5_3
 
 ## Top 4: [Curriculum](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/2)
 
@@ -31,7 +28,7 @@ Entschuldigt: Victoria, Dina, Sharon, Susanne, Anja Z., Xenia
   - Curriculum in technischen Studiengängen (Informatik, Wirtschaftsinformatik, Informationstechnik, Mechatronik, Maschinenbau, Lehramt Informatik)
 - Kurs auf eGovCampus: [Digitale Barrierefreiheit – Teilhabe für alle](https://egov-campus.org/courses/barrierefreiheit). Kurs kann als Basisangebot verwendet werden, dazu noch vertiefende Lehrangebote. Klausur kann in überwachter Form verwendet werden (Beispiel Benjamin Tannert, HS Bremen).
 - DONE Erdmuthe: Benjamin Tannert bitten, in nächster AK-Bf-Sitzung (2025-04-23) sein Lehrmodell vorzustellen
-- SHUFFLE entwickelt mit existierenden Curricula, die Bf. berücksichtigen
+- SHUFFLE entwickelt Liste mit existierenden Curricula, die Bf. berücksichtigen
 - Gerhard kann seine Vorlesung beisteuern
 - Lohnt sich der Aufwand zur Entwicklung von Referenz-Curricula? Wird das dann auch aufgegriffen werden?
 - GI könnte hier vorangehen (als Informatik). Radar-Mechanismus: Beitrag an alle GI-Mitglieder. Gerhard hat das schon gemacht, aber keine konkreten Rückmeldungen erhalten.
@@ -54,6 +51,7 @@ Update steht an: Mitarbeitende gesucht
 
 - [TRAINomat](https://trainomat.bf-lernen.de/)
 - Bei Interesse zur Mitarbeit bei Gottfried melden
+- Ticket wird jetzt geschlossen
 
 ## Top 7: Termine & Sonstiges/Infos
 
