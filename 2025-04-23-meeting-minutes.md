@@ -65,7 +65,7 @@ Update steht an: Mitarbeitende gesucht
 
 ## Nächste Sitzungen:
 - In den geraden Monaten jeweils 4. Mittwoch um 15-17 Uhr:
-  - 25.06.2025
+  - 25.06.2025 um 15.00 Uhr
   - Kein Meeting im August
-  - 22.10.2025
+  - 22.10.2025 um 15.00 Uhr
   - Kein Meeting im Dezember
