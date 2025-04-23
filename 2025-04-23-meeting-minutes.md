@@ -1,0 +1,51 @@
+Anwesend: 
+
+Entschuldigt: Victoria, Dina, Sharon, Susanne, Anja Z., Xenia
+
+[Tickets des AK](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues)
+
+## Top 1: [Handreichung Barrierefreie Formate in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/3)
+
+- Wird in BFIT-Bund AG12 besprochen
+
+## Top 2: [Handreichung Wissenschaftliche Publikationen barrierefrei veröffentlichen](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/12)
+
+- Uni Hamburg: Open-Access-Fonds: Förderlinien haben barrierefreie Publikation als Kriterium
+- Personalisierte Schulbücher fallen unter das BFSG
+
+## Top 3: [Kollaboratives Editieren im Lernkontext](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/9)
+
+- Sven ist noch dran, die Workshop-Beiträge zusammenzufassen, evtl. Eingliederung in Dokumente-Handreichung
+- 
+## Top 4: [Curriculum](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/2)
+
+- Thorsten hat [ein Dokument](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/blob/main/Curriculum.md) dazu verfasst
+- Vorschlag: 
+  - Curriculum in geisteswiss. Studiengängen (Sprachen, Philosophie, Sozialwiss., Medienjournalismus)
+  - Curriculum in technischen Studiengängen (Informatik, Wirtschaftsinformatik, Informationstechnik, Mechatronik, Maschinenbau, Lehramt Informatik)
+  - !! Gottfried: Auf main ziehen.
+- Kurs auf eGovCampus: [Digitale Barrierefreiheit – Teilhabe für alle](https://egov-campus.org/courses/barrierefreiheit). Kurs kann als Basisangebot verwendet werden, dazu noch vertiefende Lehrangebote. Klausur kann in überwachter Form verwendet werden (Beispiel Benjamin Tannert, HS Bremen).
+- DONE Erdmuthe: Benjamin Tannert bitten, in nächster AK-Bf-Sitzung (2025-04-23) sein Lehrmodell vorzustellen
+
+## Top 5: Knowledge Badge "Barrierefrei Lehren" (KB-BFL)
+
+[KB-BFL auf IAAP-DACH-Website](https://iaap-dach.org/knowledge-badges/barrierefrei-lehren.html)
+
+Update steht an: Mitarbeitende gesucht 
+- Taskforce: Gottfried, Dina, Xenia,
+
+## Top 6: TRAINomat
+
+- [TRAINomat](https://trainomat.bf-lernen.de/)
+- Bei Interesse zur Mitarbeit bei Gottfried melden
+
+## Top 7: Termine & Sonstiges/Infos
+
+- [E-Learning-Tool Decker](https://www.vbib.net/vbib24-programm/programmdetail/vbib24-corner-5-2/). [Beispielausgabe von HTML-Folien](https://cg.cs.tu-dortmund.de/decker/vbib24/vbib-deck.html#/title-slide). Demo erwünscht? - Nächstes Mal nochmals aufgreifen.
+
+Nächste Sitzungen:
+- In den geraden Monaten jeweils 4. Mittwoch um 15-17 Uhr:
+  - 25.06.2025
+  - Kein Meeting im August
+  - 22.10.2025
+  - Kein Meeting im Dezember
