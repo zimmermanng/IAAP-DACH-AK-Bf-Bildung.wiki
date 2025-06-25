@@ -1,53 +1,76 @@
-Anwesend: Steffen, Birgit, Gottfried, Thorsten, Anja Z., Maike, Michael D.
+Anwesend: Steffen, Birgit, Gottfried, Thorsten, Anja Z., Maike, Michael D., Rocio, Alexander, Philipp
 
-Entschuldigt: Victoria, Dina, Xenia
+Entschuldigt: Viele
 
 [Tickets des AK-Bf-Bildung](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues)
 
 ## Top 1: [Handreichung Barrierefreie Formate in Lernkontexten](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/3)
 
+- Finales Autorentreffen war am Montag. Neue Struktur, neue Themen.
+- Bearbeitungen werden bis 4.7. abgeschlossen (Version 1.5), dann Version 2.0
+- Danach Kommentierungsphase für BITV-Ausschuss
+- BITV-Ausschuss tagt am 9.10. 
+
+Tickets für die Handreichung unter https://gitlab.bfit-bund.de/.
+
 ## Top 2: [Handreichung Wissenschaftliche Publikationen barrierefrei veröffentlichen](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/12)
 
-- Wir streben eine separate Handreichung an, nicht Teil der Handreichung für bf. Dokumente im Lernkontext.
-- [SIGACCESS hat schon Guidelines entwickelt](https://www.sigaccess.org/welcome-to-sigaccess/resources/). Zuerst sichten und ggf. übersetzen und einbinden/verlinken.
-- Beiträge vom Austauschforum 2024 in GI-Bibliothek sind nicht getaggte PDF-Dokumente.
-- Wer könnte in einer TF mitmachen? Sven kann mal anfangen.
+- Sven wollte anfangen.
+- Kein Fortschritt bekannt.
 
 ## Top 3: [Kollaboratives Editieren im Lernkontext](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/9)
 
-- Sven ist noch dran, die Workshop-Beiträge zusammenzufassen, evtl. Eingliederung in Dokumente-Handreichung
-- Gerhard hat ein Paper über kollaborative Unterrichtsmethoden verfasst (enthält einen Abschnitt zum Thema "kollaboratives Schreiben"): Branig, M., Engel, C., Schmalfuß-Schwarz, J., Müller, E. F., & Weber, G. (2021, September). Where are we with inclusive digital further education? Accessibility through digitalization. In International Conference on Interactive Collaborative Learning (pp. 21-33). Cham: Springer International Publishing. https://link.springer.com/chapter/10.1007/978-3-030-93904-5_3
+- Sven wollte anfangen.
+- Kein Fortschritt bekannt.
 
-## Top 4: [Curriculum](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/2)
+## Top 4: [Thema Curriculum](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/issues/2)
 
 - Thorsten hat [ein Dokument](https://gitlab.bf-hdm.de/iaap-dach/bildung/ak-barrierefreiheit-bildung/-/blob/main/Curriculum.md) dazu verfasst
-- Vorschlag: 
-  - Curriculum in geisteswiss. Studiengängen (Sprachen, Philosophie, Sozialwiss., Medienjournalismus)
-  - Curriculum in technischen Studiengängen (Informatik, Wirtschaftsinformatik, Informationstechnik, Mechatronik, Maschinenbau, Lehramt Informatik)
-- Kurs auf eGovCampus: [Digitale Barrierefreiheit – Teilhabe für alle](https://egov-campus.org/courses/barrierefreiheit). Kurs kann als Basisangebot verwendet werden, dazu noch vertiefende Lehrangebote. Klausur kann in überwachter Form verwendet werden (Beispiel Benjamin Tannert, HS Bremen).
-- DONE Erdmuthe: Benjamin Tannert bitten, in nächster AK-Bf-Sitzung (2025-04-23) sein Lehrmodell vorzustellen
-- SHUFFLE entwickelt Liste mit existierenden Curricula, die Bf. berücksichtigen
-- Gerhard kann seine Vorlesung beisteuern
-- Lohnt sich der Aufwand zur Entwicklung von Referenz-Curricula? Wird das dann auch aufgegriffen werden?
-- GI könnte hier vorangehen (als Informatik). Radar-Mechanismus: Beitrag an alle GI-Mitglieder. Gerhard hat das schon gemacht, aber keine konkreten Rückmeldungen erhalten.
-- Wir sollten nach einer guten Möglichkeit suchen, Referenz-Curricula zu verbreiten (HFD, HRK, BMBF, ...).
-- Trotzdem schon mal dokumentieren, was es bereits gibt (als "Modelle"). 
+- Task Force nötig. Wer macht mit? - Rocio
+- Thorsten wird einen Aufruf über die Mailingliste machen.
+- Möglicherweise zwei Blockveranstaltungen: Schwerpunkt technisch, Schwerpunkt sozialwissenschaftlich.
 
 ## Top 5: Knowledge Badge "Barrierefrei Lehren" (KB-BFL)
 
 [KB-BFL auf IAAP-DACH-Website](https://iaap-dach.org/knowledge-badges/barrierefrei-lehren.html)
 
-## Top 7: Termine & Sonstiges/Infos
+Dritte Prüfungsrunde:
+- Johannes Kepler Universität Linz: Mi. 03.09.2025 um 12:00 Uhr
+- Technische Universität Chemnitz: Mi. 03.09.2025 um 14:00 Uhr
+- Eidgenössische Technische Hochschule Zürich: Do. 04.09.2025 um 10:00 Uhr
+- tollwerk Nürnberg: Fr. 05.09.2025 um 14:00 Uhr
+- Universität Bielefeld: Mo. 06.10.2025 um 14:00 Uhr
+- Universität Siegen: Do. 09.10.2025 um 10:00 Uhr
+- HFC Human-Factors-Consult Berlin: Fr. 10.10.2025 um 14:00 Uhr
+- Hochschule der Medien Stuttgart: Fr. 17.10.2025 um 14:00 Uhr
 
-- Umzug von gitlab.bf-lernen.de zu github.com in den nächsten Monaten
-  - Bitte an alle: Schon mal ein Account bei github.com anlegen
-  - Soll unser Projekt öffentlich oder privat sein?
-  - Keine Einwände
-  - Gottfried macht entsprechende Vorbereitungen
+Größeres inhaltliches Update steht an.
 
-## Nächste Sitzungen:
-- In den geraden Monaten jeweils 4. Mittwoch um 15-17 Uhr:
-  - 25.06.2025 um 15.00 Uhr
-  - Kein Meeting im August
-  - 22.10.2025 um 15.00 Uhr
-  - Kein Meeting im Dezember
+## Top 6: Sonstiges
+
+Zusammenlegung AK Barrierefreiheit-Bildung und AG12 Barrierefreiheit in der Hochschule für den Rest von 2025
+- Große thematische Überschneidung, Mitglieder im Prinzip identisch
+- Beide Gruppen sollen weiterhin bestehen, inkl. beide Mailinglisten
+- Gemeinsamer Termin für beide Gruppen möglich, alle Themen zusammen besprechen
+- Plan: Zweimonatlich treffen mit beiden Gruppen gemeinsam, immer auf Teams, getrennte Protokolle
+- Michael informiert den IAAP-DACH Beirat
+
+Umzug von gitlab.bf-lernen.de zu github.com in den nächsten Monaten
+- Handreichungen/Publikationen müssen bei BFIT-Bund bleiben
+- Ticket möglicherweise auf github umziehen
+- Bitte an alle: Schon mal ein Account bei github.com anlegen
+- Zunächst ein privates Projekt anlegen, später möglicherweise öffentlich
+- Gottfried macht entsprechende Vorbereitungen
+
+Erfahrungsaustausch: Handreichung zum Vergabeprozess
+- Infos im URZ verbreitet, gut angekommen
+- Schwieriger Termin mit Dezernat: Ausschreibungen für die ganze Uni. Wie geht man damit um?
+- Allgemeine Erfahrung, nicht nur an Hochschulen. Bedarf ist da.
+- Handreichung für Kauf-Software ist in Arbeit.
+- Einfluss auf obere Gremien nehmen: Rektorat, Senat?
+
+## Top 7: Nächste Sitzungen (gemeinsam mit BFIT-Bund AG12)
+
+In den ungeraden Monaten jeweils 4. Mittwoch um 15-17 Uhr:
+  - 17.09.2025 um 15.00 Uhr (am 24.09. ist das IAAP-DACH Event in Berlin)
+  - 26.11.2025 um 15.00 Uhr
