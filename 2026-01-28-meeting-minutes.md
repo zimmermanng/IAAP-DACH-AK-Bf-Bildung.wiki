@@ -1,8 +1,6 @@
-# 
+# Gemeinsame Besprechung 2026-01-28 von BFIT-Bund AG12 und IAAP-DACH AK Bf-Bildung
 
 Anwesend: Alexander Pfingstl, Petra Hagemann, Anne Groß, Uwe Dombeck, Anja Ziemer, Susanne Peschke, Michael Karbe, Sven Bittenbinder, Birgit Peböck, Steffen Puhl, Elaine Donderer, Maike Lorenz
-
-Entschuldigt: Michael Düren
 
 Neu dabei: 
 * Petra Hagemann & Elaine Donderer, Umweltbundesamt, zuständig für Barrierefreiheit
