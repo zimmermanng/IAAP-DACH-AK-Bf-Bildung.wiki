@@ -4,22 +4,29 @@ Anwesend: Alexander Pfingstl, Petra Hagemann, Anne Groß, Uwe Dombeck, Anja Ziem
 
 Entschuldigt: Michael Düren
 
-Neu dabei: Petra Hagemann, Umweltbundesamt, zuständig für Barrierefreiheit
+Neu dabei: Petra Hagemann & Elaine Donderer, Umweltbundesamt, zuständig für Barrierefreiheit
 
 ## Barrierefreie Darstellung von Daten
 
-Umweltbundesamt würde gerne eine Handreichung dazu entwickeln. Hauptthema: Visualisierung von Daten.
+Umweltbundesamt würde gerne eine Handreichung dazu entwickeln. Hauptthema: Datenveröffentlichung, -visualisierung.
+
+Initiales Team:
+- Petra Hagemann
+- Elaine Donderer
+- Michael Karbe
+- Gottfried Zimmermann (als Betreuer von Bachelorthesen)
+- Sven Bittenbinder (als Betreuer von Bachelorthesen)
 
 ## Neues gibhub-Repository: https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung
 * Kommen alle drauf?
 * Öffentlich freigeben? Homepage, Issues, Wiki
 	
 ## Offene Tickets
-* #2 Handreichung: Wissenschaftliche Publikationen barrierefrei veröffentlichen
-* #5 Kollaboratives Editieren in Lernkontexten 
-* #6 Knowledge Badge "Barrierefrei lehren"
-* #11 Barrierefreie Formate in Lernkontexten
-* #12 Thema Curriculum
+* [#2 Handreichung: Wissenschaftliche Publikationen barrierefrei veröffentlichen](https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues/2)
+* [#5 Kollaboratives Editieren in Lernkontexten](https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues/5)
+* [#6 Knowledge Badge "Barrierefrei lehren"](https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues/6)
+* [#11 Barrierefreie Formate in Lernkontexten](https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues/11)
+* [#12 Thema Curriculum](https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues/12)
 
 ## Themen für „barrierefreie Dokumente in Lernkontexten“ Version 3
 
