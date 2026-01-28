@@ -58,7 +58,7 @@ Gottfried: Online-Gespräch mit Ralf Schindofski zu einer erneuten Durchführung
 
 ## Sonstiges
 
-Susanne: Uni Hamburg ist jetzt auch befugte Stelle. Bei Interesse melden.
+Susanne: Uni Hamburg ist jetzt auch befugte Stelle. Bei Interesse melden: befugte-stelle@uni-hamburg.de.
 
 ## Termine
 
