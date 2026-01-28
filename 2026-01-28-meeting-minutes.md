@@ -28,7 +28,18 @@ Initiales Team:
 * [#11 Barrierefreie Formate in Lernkontexten](https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues/11)
 * [#12 Thema Curriculum](https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues/12)
 
-## Themen für „barrierefreie Dokumente in Lernkontexten“ Version 3
+## Themen für „Barrierefreie Dokumente in Lernkontexten“ Version 3
+
+Alexander wird koordinieren. Sucht Autorenteam. Zeitraum: Schreiben bis Ende Juli 2026.
+
+Themen, die fehlen oder ausgebaut werden sollten:
+- Tabellen in PDF (Birgit)
+- EPUB3
+
+Autorenteam:
+- Alexander Pfingstl, Birgit Peböck, Michael Karbe, Anja Ziemer, Anne Groß, Thorsten Schwarz?
+
+Alexander wird zu einem ersten Besprechungstermin (Mitte/Ende Feb.) einladen.
 
 ## Aktueller Stand der Hochschulumfrage
 
