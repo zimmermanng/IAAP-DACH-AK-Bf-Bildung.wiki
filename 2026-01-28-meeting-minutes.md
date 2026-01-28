@@ -4,7 +4,10 @@ Anwesend: Alexander Pfingstl, Petra Hagemann, Anne Groß, Uwe Dombeck, Anja Ziem
 
 Entschuldigt: Michael Düren
 
-Neu dabei: Petra Hagemann & Elaine Donderer, Umweltbundesamt, zuständig für Barrierefreiheit
+Neu dabei: 
+* Petra Hagemann & Elaine Donderer, Umweltbundesamt, zuständig für Barrierefreiheit
+* Anne Groß, HTWK Leipzig
+* Michael Karbe, PDF Association
 
 ## Barrierefreie Darstellung von Daten
 
@@ -52,6 +55,10 @@ Gottfried: Online-Gespräch mit Ralf Schindofski zu einer erneuten Durchführung
 * Handreichung barrierefreie Formate in Lernkontexten
 * Handreichung Datenvisualisierung
 * Hochschulumfrage
+
+## Sonstiges
+
+Susanne: Uni Hamburg ist jetzt auch befugte Stelle. Bei Interesse melden.
 
 ## Termine
 
