@@ -43,3 +43,19 @@ Alexander wird zu einem ersten Besprechungstermin (Mitte/Ende Feb.) einladen.
 
 ## Aktueller Stand der Hochschulumfrage
 
+Sarah Bohnert arbeitet letzte Änderungen bis 22.02.2026 ein. Das Dokument geht dann an den Ausschuss und kann von diesem kommentiert werden.
+
+Gottfried: Online-Gespräch mit Ralf Schindofski zu einer erneuten Durchführung der Hochschulumfrage. Bedingungen: Verpflichtung der Hochschulen, Finanzen.
+
+## Schwerpunktthemen für 2026
+
+* Handreichung barrierefreie Formate in Lernkontexten
+* Handreichung Datenvisualisierung
+* Hochschulumfrage
+
+## Termine
+
+* Nächstes Meeting: Mi 25.03.2026 um 15-17 Uhr
+* 26.03.2026 Axes4-Day in Berlin
+* 24.04.2026 Neunter Accessibility Day an der Hochschule der Medien, Stuttgart
+* 23.-24.10.2026 Workshop barrierefreie Dokumente an der Uni Hamburg
