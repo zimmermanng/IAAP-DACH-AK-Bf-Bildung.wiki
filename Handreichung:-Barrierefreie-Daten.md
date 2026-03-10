@@ -1,6 +1,6 @@
 # Bachelor_Ausschreibungstexte
 # Entwurf 1: Barrierefreiheit von Datenerhebungssystemen
-### ## Bachelorthesis: Analyse der Barrierefreiheit von digitalen Umfrage- und Beteiligungsplattformen
+### Bachelorthesis: Analyse der Barrierefreiheit von digitalen Umfrage- und Beteiligungsplattformen
 ## Kontext und Hintergrund
 Daten bilden die Grundlage für wissenschaftliche und politische Entscheidungen. Diese werden häufig über Online-Umfragen erhoben. Sind diese Systeme nicht barrierefrei, werden Menschen mit Behinderungen systematisch ausgeschlossen. Dies führt zu einer Verzerrung der Datenbasis (Bias).
 
@@ -52,3 +52,17 @@ Viele Web-Bibliotheken bieten zwar theoretisch Barrierefreiheits-Features an, di
 * Selbstständiges Arbeiten und Eigeninitiative bei der Recherche.
 * Grundkenntnisse der digitalen Barrierefreiheit.
 * Grundlegendes Verständnis von Webtechnologien (HTML/CSS), jedoch keine tiefen Programmierkenntnisse erforderlich.
+
+# Literatursynthese
+## i.	Datenerstellung, -eingabe oder -erfassung
+## ii.	Datenverarbeitung
+## iii.	Datenanalyse und -visualisierung
+•	Marriott, K., Lee, B., Butler, M., Cutrell, E., Ellis, K., Goncu, C., Hearst, M., McCoy, K., & Szafir, D. A. (2021). Inclusive data visualization for people with disabilities: A call to action. Interactions, 28(3), 47–51. https://doi.org/10.1145/3457875
+•	Schuster, W. (2012). Partizipative Karten-und Routendienste für Menschen mit Mobilitätsbehinderung–Herausforderungen für Datenmodellierung und Interfacedesign. na. https://gispoint.de/fileadmin/user_upload/paper_gis_open/AGIT_2012/537520085.pdf 
+•	Stoyanova, M. (2024). Richtlinien für barrierefreie interaktive Tabellen: Entwicklung, Evaluation und Empfehlungen für inklusive digitale Umgebungen (Bachelor's thesis). https://hdms.bsz-bw.de/frontdoor/deliver/index/docId/7123/file/Bachelorarbeit_StoyanovaMariya.pdf 
+•	Zobl, F., Hennig, S., Neuschmid, J., & Wasserburger, W. W. (2013). Barrierefreie Karten: Entwicklung einer webbasierten Desktop-und mobilen Anwendung für sehbeeinträchtigte und blinde Personen. KN-Journal of Cartography and Geographic Information, 63(6), 319-327. 
+## iv.	Datenaustausch oder -veröffentlichung
+## v.	Archivierung/Metadaten
+•	Blumesberger, S. (2019). Barrierefreiheit und Repositorien–Nachdenken über Open Science für alle. bit online, 22, 297-302. https://b-i-t-online.de/heft/2019-04-fachbeitrag-blumesberger.pdf 
+•	Leuschel, L. Barrierefreie Facettensuche. https://nbn-resolving.org/urn:nbn:de:bsz:l189-qucosa2-963110 
+•	Fiala, S. (2019, September). Kennzeichnung barrierefreier Dateien–eine Zusammenstellung am Beispiel MARC21 und MODS. 
