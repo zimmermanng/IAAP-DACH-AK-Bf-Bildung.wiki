@@ -5,30 +5,33 @@
 Daten bilden die Grundlage für wissenschaftliche und politische Entscheidungen. Diese werden häufig über Online-Umfragen erhoben. Sind diese Systeme nicht barrierefrei, werden Menschen mit Behinderungen systematisch ausgeschlossen. Dies führt zu einer Verzerrung der Datenbasis (Bias).
 
 ## Problemstellung
-Viele Tools (z. B. SurveyMonkey, LimeSurvey) erfüllen Barrierefreiheitsstandards (WCAG) nur unzureichend. Besonders komplexe Fragetypen (z. B. Schieberegler, Sortieraufgaben) sind für Screenreader-Nutzer oft unbedienbar. Es fehlt an einer systematischen Übersicht, welche Tools für inklusive Forschung geeignet sind.
+Viele Tools (z. B. SurveyMonkey, LimeSurvey) erfüllen Barrierefreiheitsanforderungen (WCAG) nur unzureichend. Besonders komplexe Fragetypen (z. B. Schieberegler, Sortieraufgaben) sind für Menschen mit Behinderungen oft nicht bedienbar. Es fehlt an einer systematischen Übersicht, welche Tools für inklusive Forschung geeignet sind.
 
-## Ziel der Arbeit
+## Ziel der Arbeit A
 * Vergleichende Analyse: Untersuchung gängiger Befragungstools hinsichtlich ihrer Zugänglichkeit.
-* Experten-Audit: Prüfung kritischer Interaktionselemente nach gängigen Standards (BITV / WCAG).
 * Handlungsempfehlung: Erstellung eines Leitfadens für die Auswahl und Konfiguration barrierefreier Umfragetools.
+
+## Ziel der Arbeit B
+* Experten-Audit: Prüfung kritischer Interaktionselemente nach gängigen Standards (BITV / WCAG).
+* Erstellung einer Übersicht/Leitfaden, welche Interaktionselemente für welche Fragetypen barrierefrei genutzt werden können
 
 * ## Voraussetzungen
 * Selbstständiges Arbeiten und methodisches Vorgehen.
 * Grundkenntnisse der digitalen Barrierefreiheit (z. B. Verständnis von Alternativtexten und Tastaturbedienbarkeit).
 * Interesse an empirischer Sozialforschung oder Nutzerschnittstellen.
 
-# Entwurf 2: Unterstützung für informative Alternativtexte
+# Entwurf 2: Unterstützung für informative Alternativtexte für Diagramme
 ### Bachelorthesis: Erarbeitung von Richtlinien für die barrierefreie Textbeschreibung von Datenvisualisierungen
 ## Kontext und Hintergrund
-Datenvisualisierungen machen komplexe Sachverhalte schnell erfassbar. Für blinde Menschen bleiben diese Infos jedoch verborgen, wenn keine hochwertigen Alternativtexte (ALT-Texte) vorliegen. Forschende wissen oft nicht, wie sie eine Grafik (z. B. ein Boxplot oder ein komplexes Umweltdiagramm) prägnant beschreiben sollen.
+Datenvisualisierungen machen komplexe Sachverhalte schnell erfassbar. Für blinde Menschen bleiben diese Infos jedoch verborgen, wenn keine hochwertigen Alternativtexte (ALT-Texte) vorliegen. Forschende wissen oft nicht, wie sie ein Diagramm (z. B. ein Boxplot oder ein komplexes Umweltdiagramm) prägnant beschreiben sollen.
 
 ## Problemstellung
-Standard-Richtlinien für Bilder sind oft zu vage für Daten. Es fehlen spezifische Strukturen: Welche statistischen Werte sind essenziell? Wie beschreibt man einen Trend, ohne zu interpretieren?
+Standard-Richtlinien für Bilder sind oft zu vage für Datendarstellungen. Es fehlen spezifische Strukturen: Welche statistischen Werte sind essenziell? Wie beschreibt man einen Trend, ohne zu interpretieren?
 
 ## Ziel der Arbeit
-* Analyse: Untersuchung bestehender Best Practices für die Beschreibung von Grafiken.
-* Konzeption: Entwicklung eines strukturierten Leitfadens (Checklisten/Entscheidungsbäume) für verschiedene Grafiktypen (z. B. Balken-, Linien- und Streudiagramme).
-* Prototyping: Entwurf eines konzeptionellen Modells (z. B. als Klick-Dummy oder strukturierter Fragebogen), das Autoren Schritt für Schritt zur fertigen Bildbeschreibung führt.
+* Analyse: Untersuchung bestehender Best Practices für die Beschreibung von Diagrammen.
+* Konzeption: Entwicklung eines strukturierten Leitfadens (Checklisten/Entscheidungsbäume) für verschiedene Diagrammtypen (z. B. Balken-, Linien- und Streudiagramme).
+* Prototyping: Entwurf eines konzeptionellen Best Practice-Modells (z. B. als Klick-Dummy oder strukturierter Fragebogen), das Autoren Schritt für Schritt zur fertigen Bildbeschreibung führt.
 
 ## Voraussetzungen
 * Selbstständiges Arbeiten bei der Literaturrecherche und Konzepterstellung.
