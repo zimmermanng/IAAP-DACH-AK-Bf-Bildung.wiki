@@ -20,7 +20,7 @@ Viele Tools (z. B. SurveyMonkey, LimeSurvey) erfüllen Barrierefreiheitsanforder
 * Grundkenntnisse der digitalen Barrierefreiheit (z. B. Verständnis von Alternativtexten und Tastaturbedienbarkeit).
 * Interesse an empirischer Sozialforschung oder Nutzerschnittstellen.
 
-*##Literatur & Weitere Links
+* ## Literatur & Weitere Links
 https://www.soscisurvey.de/ 
 
 # Entwurf 2: Unterstützung für informative Alternativtexte für Diagramme
