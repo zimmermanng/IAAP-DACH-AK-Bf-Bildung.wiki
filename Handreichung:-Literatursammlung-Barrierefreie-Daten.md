@@ -14,10 +14,10 @@ Empfehlungen für barrierefreie Visualisierungen, Beschreibungen, Interpretation
 Barrierefreiheit der Visualisierungsformate (Maps, Diagramme, Tabellen), Fürs Umweltbundesamt wichtig: Spezifische Empfehlungen für die Gestaltung von Umweltkarten und GIS-Visualisierungen (z.B. für Farbkontraste oder  die Möglichkeit räumliche Informationen über alternative Textbeschreibungen oder strukturierte Tabellen abzurufen
 Empfehlungen für dynamisch erzeugte Datenvisualisierungen, evtl. auch Untersuchung der Web-Bibliotheken (wie D3.js oder Leaflet) für dynamische Grafiken auf Barrierefreiheit
 
-*  •	Marriott, K., Lee, B., Butler, M., Cutrell, E., Ellis, K., Goncu, C., Hearst, M., McCoy, K., & Szafir, D. A. (2021). Inclusive data visualization for people with disabilities: A call to action. Interactions, 28(3), 47–51. https://doi.org/10.1145/3457875
-* •	Schuster, W. (2012). Partizipative Karten-und Routendienste für Menschen mit Mobilitätsbehinderung–Herausforderungen für Datenmodellierung und Interfacedesign. na. https://gispoint.de/fileadmin/user_upload/paper_gis_open/AGIT_2012/537520085.pdf 
-* •	Stoyanova, M. (2024). Richtlinien für barrierefreie interaktive Tabellen: Entwicklung, Evaluation und Empfehlungen für inklusive digitale Umgebungen (Bachelor's thesis). https://hdms.bsz-bw.de/frontdoor/deliver/index/docId/7123/file/Bachelorarbeit_StoyanovaMariya.pdf 
-* •	Zobl, F., Hennig, S., Neuschmid, J., & Wasserburger, W. W. (2013). Barrierefreie Karten: Entwicklung einer webbasierten Desktop-und mobilen Anwendung für sehbeeinträchtigte und blinde Personen. KN-Journal of Cartography and Geographic Information, 63(6), 319-327. 
+*  Marriott, K., Lee, B., Butler, M., Cutrell, E., Ellis, K., Goncu, C., Hearst, M., McCoy, K., & Szafir, D. A. (2021). Inclusive data visualization for people with disabilities: A call to action. Interactions, 28(3), 47–51. https://doi.org/10.1145/3457875
+* Schuster, W. (2012). Partizipative Karten-und Routendienste für Menschen mit Mobilitätsbehinderung–Herausforderungen für Datenmodellierung und Interfacedesign. na. https://gispoint.de/fileadmin/user_upload/paper_gis_open/AGIT_2012/537520085.pdf 
+* Stoyanova, M. (2024). Richtlinien für barrierefreie interaktive Tabellen: Entwicklung, Evaluation und Empfehlungen für inklusive digitale Umgebungen (Bachelor's thesis). https://hdms.bsz-bw.de/frontdoor/deliver/index/docId/7123/file/Bachelorarbeit_StoyanovaMariya.pdf 
+* Zobl, F., Hennig, S., Neuschmid, J., & Wasserburger, W. W. (2013). Barrierefreie Karten: Entwicklung einer webbasierten Desktop-und mobilen Anwendung für sehbeeinträchtigte und blinde Personen. KN-Journal of Cartography and Geographic Information, 63(6), 319-327. 
 
 ## iv.	Datenaustausch oder -veröffentlichung
 Empfehlungen für barrierefreie Plattformen für die Veröffentlichung
@@ -29,6 +29,6 @@ Formate für Metadaten, einschl. Metadaten-Vererbung: Wie wird sichergestellt, d
 Überlegungen zu einer Barrierefreiheits-Kennzeichnung: Aufnahme eines obligatorischen Metadaten-Feldes, das den Barrierefreiheitsgrad des Datensatzes und seiner Derivate angibt (z.B. "WCAG 2.1 AA konform", "Kognitive Barrieren beachtet: Ja/Nein").
 Priorisierung des Legacy-Datenbestands: Entwicklung eines Kriterienkatalogs, um zu bestimmen, welche historischen, nicht-barrierefreien PDF-Berichte oder Datentabellen aufgrund ihrer hohen Abrufzahlen oder Relevanz retrospektiv in ein barrierefreies Format überführt werden müssen.
 
-* •	Blumesberger, S. (2019). Barrierefreiheit und Repositorien–Nachdenken über Open Science für alle. bit online, 22, 297-302. https://b-i-t-online.de/heft/2019-04-fachbeitrag-blumesberger.pdf 
-* •	Leuschel, L. Barrierefreie Facettensuche. https://nbn-resolving.org/urn:nbn:de:bsz:l189-qucosa2-963110 
-* •	Fiala, S. (2019, September). Kennzeichnung barrierefreier Dateien–eine Zusammenstellung am Beispiel MARC21 und MODS. 
+* Blumesberger, S. (2019). Barrierefreiheit und Repositorien–Nachdenken über Open Science für alle. bit online, 22, 297-302. https://b-i-t-online.de/heft/2019-04-fachbeitrag-blumesberger.pdf 
+* Leuschel, L. Barrierefreie Facettensuche. https://nbn-resolving.org/urn:nbn:de:bsz:l189-qucosa2-963110 
+* Fiala, S. (2019, September). Kennzeichnung barrierefreier Dateien–eine Zusammenstellung am Beispiel MARC21 und MODS. 
