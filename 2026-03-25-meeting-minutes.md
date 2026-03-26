@@ -27,7 +27,7 @@ Neues Ticket #14
 -	Hierzu ist eine Veröffentlichung geplant
 
 ## TOP 05 Handreichung: Wissenschaftliche Publikationen
-Ticket #2
+[Ticket #2](../issues/2)
 
 ## TOP 06 Kollaboratives Editieren
 Ticket #5
