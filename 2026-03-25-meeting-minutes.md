@@ -4,7 +4,7 @@ Link zu Tickets in github: https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildun
 
 ## Top 01: Aktueller Stand Taskforce A: Barrierefreie Dokumente in Lernkontexten
 
-Ticket #11
+[Ticket #11](../issues/11)
 -	Version 2.2 wurde gestern verabschiedet und veröffentlicht
 -	Nächstes Autorentreffen ist am 13. April
 -	Version 3 soll im Sommer fertiggestellt werden
@@ -21,7 +21,7 @@ Ticket #11
 -	Zeitpunkt einer BITV-Evaluation steht noch nicht fest
 
 ## TOP 04 Diskussion zu Overlay-Tools
-Neues Ticket #14
+Neues [Ticket #14](../issues/14)
 -	Overlay-Tools sind gut, wenn sie eine barrierefreie Seite noch besser machen
 -	Es gibt ein Projekt, in dem dokumentiert wird, was diese Tools nicht können
 -	Hierzu ist eine Veröffentlichung geplant
@@ -30,16 +30,16 @@ Neues Ticket #14
 [Ticket #2](../issues/2)
 
 ## TOP 06 Kollaboratives Editieren
-Ticket #5
+[Ticket #5](../issues/5)
 
 ## TOP 07 Knowledge Badge “Barrierefrei lehren”
-Ticket #6
+[Ticket #6](../issues/6)
 
 ## TOP 08 Handreichung: Barrierefreie Darstellung von Daten
-Ticket #13
+[Ticket #13](../issues/13)
 
 ## TOP 09 Thema Curriculum
-Ticket #12
+[Ticket #12](../issues/12)
 -	Zurzeit arbeitet niemand daran
 -	Auf Abstellgleis schieben
 
