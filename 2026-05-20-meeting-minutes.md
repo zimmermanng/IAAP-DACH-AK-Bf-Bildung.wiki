@@ -2,16 +2,16 @@
 
 Link zu Tickets in github: https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/issues
 
-## Top 00: Kurze Vorstellungsrunde
+## TOP: Kurze Vorstellungsrunde
 
-Teilnehmende: Michael, Gottfried, Gerhard, Petra, Uwe, Anja
+Teilnehmende: Michael, Gottfried, Gerhard, Petra, Uwe, Anja, Béa
 
 Neu dabei: 
 - Werner Hänggi, Managing Director MINT Access GmbH
 - Reda, Instructional Designerin bei einer Bildungsagentur
 - Udo Teßmer, Universität Duisburg-Essen
 
-## Top 01: Aktueller Stand Taskforce A: Barrierefreie Dokumente in Lernkontexten
+## TOP: Aktueller Stand Taskforce A: Barrierefreie Dokumente in Lernkontexten
 
 [Ticket #11](../issues/11) - Anja berichtet
 - [Version 2.2](https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext/) veröffentlicht
@@ -19,38 +19,50 @@ Neu dabei:
 - Issues für Version 3.0: 
 - Inhaltlich: Mathematische Formeln, Tabellen
 
-## Top 02: Aktueller Stand Taskforce B: Aktueller Stand Veröffentlichung Hochschulumfrage
+## TOP: Aktueller Stand Taskforce B: Aktueller Stand Veröffentlichung Hochschulumfrage
 - Freigabe der Veröffentlichung hängt noch bei BMAS
 - Weitere Umfrage steht in den Sternen. Bedingung wäre, dass die Hochschulen zur Antwort verpflichtet werden, und dass es ein Budget dafür gibt. 
 
-## TOP 03 Overlay-Tools an Hochschulen
+## TOP Overlay-Tools an Hochschulen
 [Ticket #14](../issues/14)
 - Leider kein Workshop dazu bei der ICCHP-Konferenz.
 - Es wird demnächst ein Flyer zu praxisnahen Beispielen geben, bei denen Overlay-Tools nicht zuverlässig helfen.
 - Ressourcen zum Thema: https://trainomat.bf-lernen.de/?q=&tags=%28I%29+OverlayTools
 - Demnächst: Masterthesis zum Thema "Der Nutzende als Finalist: Eine systematische Evaluationsstudie von Lösungen zur 
-darstellungsbezogenen Anpassung von Webseiten aus Nutzer- und Beschaffungsperspektive"
+darstellungsbezogenen Anpassung von Webseiten aus Nutzer- und Beschaffungsperspektive".
 - Gerhard weist auf die Pflicht von LMS-Betreibern hin, eine EzB bereitzustellen. Mögliche Optionen: Landesüberwachungsstellen, Zertifizierungen.
 
-## TOP 08 Handreichung: Barrierefreie Darstellung von Daten
+## TOP Handreichung: Barrierefreie Darstellung von Daten
 [Ticket #13](../issues/13)
-- 
+- Aktuell Literatursammlung: https://github.com/zimmermanng/IAAP-DACH-AK-Bf-Bildung/wiki/Handreichung-Literatursammlung-Barrierefreie-Daten
+- Relativ unbearbeitet: Tools zur Datenvisualisierung
+- Gottfried hat Themen für Abschlussarbeiten ausgeschrieben: https://gitlab.mi.hdm-stuttgart.de/team-zimmermann/ausschreibungen/-/wikis/home
 
-## TOP 07 Knowledge Badge “Barrierefrei lehren”
+## TOP Knowledge Badge “Barrierefrei lehren”
 [Ticket #6](../issues/6)
+- 4. Prüfungsrunde im Juni/Juli 2026
+- Siehe https://github.com/zimmermanng/KB-BFL
+- Bisher 10 Anmeldungen
+- Anregung: Kosten staffeln nach Einkommen bzw. andere Bedingungen.
 
-## TOP 06 Kollaboratives Editieren
+## TOP Kollaboratives Editieren
 [Ticket #5](../issues/5)
+- Läuft jetzt unter "Suche Pate"
 
-## TOP 05 Handreichung: Wissenschaftliche Publikationen barrierefrei veröffentlichen
+## TOP Handreichung: Wissenschaftliche Publikationen barrierefrei veröffentlichen
 [Ticket #2](../issues/2)
+- Wir wollten dazu eine Handreichung entwickeln.
+- Ein Verlag kann von den Autorinnen und Autoren verlangen, barrierefreie Manuskripte zu liefern.
+- Alternativtexte müssen von Autorinnen und Autoren eingepflegt werden.
+- Möglicherweise Fachgruppe Informatik und Inklusion mit einbeziehen. Gerhard bringt das Thema ein.
 
-## TOP 09 Thema Curriculum
-[Ticket #12](../issues/12)
--	Zurzeit arbeitet niemand daran
--	Auf Abstellgleis schieben
+## TOP Sonstiges
 
-## TOP 10 Nächster Termin
-Aufgrund von Pfingstferien wurde der nächste Termin verschoben.
-Neues Datum: 20. Mai 2026 
+Werbung machen für KB-BFL.
+
+## TOP Nächste Termine
+
+- Mi 22.07. um 15.00 Uhr
+- Mi 23.09. um 15.00 Uhr
+- Mi 25.11. um 15.00 Uhr
 
