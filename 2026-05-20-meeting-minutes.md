@@ -16,7 +16,7 @@ Neu dabei:
 [Ticket #11](../issues/11) - Anja berichtet
 - [Version 2.2](https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext/) veröffentlicht
 - Version 3.0 in Vorbereitung. Deadline für Editorenteam: 29.07.2026. Deadline für finale Version: 08.10.2026.
-- Issues für Version 3.0: 
+- [Issues für Version 3.0 im BFIT-Bund gitlab](https://gitlab.bfit-bund.de/bfit/ag12/barrierefreie-dokumente-in-lernkontexten/-/issues)
 - Inhaltlich: Mathematische Formeln, Tabellen
 
 ## TOP: Aktueller Stand Taskforce B: Aktueller Stand Veröffentlichung Hochschulumfrage
