@@ -17,7 +17,13 @@ Neu dabei:
 - [Version 2.2](https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext/) veröffentlicht
 - Version 3.0 in Vorbereitung. Deadline für Editorenteam: 29.07.2026. Deadline für finale Version: 08.10.2026.
 - [Issues für Version 3.0 im BFIT-Bund gitlab](https://gitlab.bfit-bund.de/bfit/ag12/barrierefreie-dokumente-in-lernkontexten/-/issues)
-- Inhaltlich: Mathematische Formeln, Tabellen
+- Das Autor:innenteam nimmt in aktuellen Beiträgen Linkchecks sowie -aktualisierungen vor.
+- Bestehende Beiträge werden ggf. aktualisiert, z.B. Tipps & Tricks zu Word und bei Apache FOP, Hinweis auf KI in PAC.
+- Neue Beiträge soll es geben zu: Vorlagenmanagement, Typst, PDFix, jsPDF, Libre Office Writer sowie aus Google Docs.
+- Der nächster Termin im Autor:innenteam ist am 29. Juni - bis dahin sollte alles soweit stehen.
+- Der Ausschuss soll im Juli Zeit zum Kommentieren haben und im August könnten wir die Anmerkungen dann durcharbeiten.
+- Die nächste Ausschusssitzung findet am 8. Oktober statt, die finale Version muss 4 Wochen vorher vorliegen.
+- Zu Mathematik: https://handreichungen.bfit-bund.de/bf-dokumente-lernkontext/mathematik.html
 
 ## TOP: Aktueller Stand Taskforce B: Aktueller Stand Veröffentlichung Hochschulumfrage
 - Freigabe der Veröffentlichung hängt noch bei BMAS
