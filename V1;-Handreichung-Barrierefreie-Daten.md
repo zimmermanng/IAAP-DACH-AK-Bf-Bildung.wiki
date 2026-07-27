@@ -4,4 +4,6 @@ Wir freuen uns über Feedback und Kommentare im Prüfmodus und bedanken uns im V
 
 [2026-07-27_Handreichung_barrierefreie Daten_v1.docx](https://github.com/user-attachments/files/30411566/2026-07-27_Handreichung_barrierefreie.Daten_v1.docx)
 
+Kommentierte Versionen bitte nachfolgend beifügen, ohne die Originaldatei zu entfernen. 
+
 Sollten Fragen oder Anliegen aufkommen, so können Sie mich gerne direkt über folgende E-Mail kontaktieren: elaine.donderer@uba.de
