@@ -12,7 +12,7 @@ Wir freuen uns über Feedback und Kommentare im Prüfmodus und bedanken uns im V
 Kommentierte Versionen bitte nachfolgend versioniert beifügen, ohne die Originaldatei zu entfernen. 
 
 Sollten Fragen oder Anliegen aufkommen, so können Sie mich gerne direkt über folgende E-Mail kontaktieren: elaine.donderer@uba.de
-**Finale Deadline für Inhaltliche Hinweise & Feedback 11.12.2026**
+**Finale Deadline für Inhaltliche Hinweise, Korrekturlesung im AK & Feedback 11.12.2026**
 
 Ablauf/Nächste Schritte (nach 11.12); zur Publikation in der BFIT muss der Text als Word-Dokument ohne Fußnoten den Weg über den Ausschuss für barrierefreie Informationstechnik gehen.
 Das heißt konkret:
