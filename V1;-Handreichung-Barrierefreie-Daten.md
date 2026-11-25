@@ -12,3 +12,14 @@ Wir freuen uns über Feedback und Kommentare im Prüfmodus und bedanken uns im V
 Kommentierte Versionen bitte nachfolgend versioniert beifügen, ohne die Originaldatei zu entfernen. 
 
 Sollten Fragen oder Anliegen aufkommen, so können Sie mich gerne direkt über folgende E-Mail kontaktieren: elaine.donderer@uba.de
+**Finale Deadline für Inhaltliche Hinweise & Feedback 11.12.2026**
+
+Ablauf/Nächste Schritte (nach 11.12); zur Publikation in der BFIT muss der Text als Word-Dokument ohne Fußnoten den Weg über den Ausschuss für barrierefreie Informationstechnik gehen.
+Das heißt konkret:
+-	Kurze interne Durchsicht des Dokumentes
+-	Kommentierung des Ausschusses (ca. 4 Wochen)
+-	Wenn Kommentare eingegangen sind, sollten diese von den Autoren bearbeitet werden, also angenommen, aber zumindest beantwortet werden
+-	Anschließend geht es dann in die Abstimmung mit dem Ausschuss. Schriftliches Verfahren, dauert noch mal so ca. 3 Wochen.
+-	In der Zwischenzeit bitten wir das BMAS ebenfalls um Zustimmung.
+
+
