@@ -8,7 +8,9 @@ Wir freuen uns über Feedback und Kommentare im Prüfmodus und bedanken uns im V
 
 [2026-11-25_Handreichung_barrierefreie_Daten_v3.docx](https://github.com/user-attachments/files/35413768/2026-11-25_Handreichung_barrierefreie_Daten_v3.docx)
 
-[2026-11-26_Handreichung_barrierefreie_Daten_v4.docx](https://github.com/user-attachments/files/35513368/2026-11-26_Handreichung_barrierefreie_Daten_v4.docx) (**aktuelle Version** zum Weiterarbeiten)
+[2026-11-26_Handreichung_barrierefreie_Daten_v4.docx](https://github.com/user-attachments/files/35513368/2026-11-26_Handreichung_barrierefreie_Daten_v4.docx) 
+
+[2026-12-01_Handreichung_barrierefreie_Daten_v5.docx](https://github.com/user-attachments/files/35672673/2026-12-01_Handreichung_barrierefreie_Daten_v5.docx)(**aktuelle Version** zum Weiterarbeiten)
 
 
 Kommentierte Versionen bitte nachfolgend versioniert beifügen, ohne die Originaldatei zu entfernen. 
@@ -23,5 +25,4 @@ Das heißt konkret:
 -	Wenn Kommentare eingegangen sind, sollten diese von den Autoren bearbeitet werden, also angenommen, aber zumindest beantwortet werden
 -	Anschließend geht es dann in die Abstimmung mit dem Ausschuss. Schriftliches Verfahren, dauert noch mal so ca. 3 Wochen.
 -	In der Zwischenzeit bitten wir das BMAS ebenfalls um Zustimmung.
-
 
