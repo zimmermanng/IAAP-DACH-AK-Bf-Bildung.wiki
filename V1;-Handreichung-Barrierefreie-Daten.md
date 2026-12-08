@@ -12,9 +12,7 @@ Wir freuen uns über Feedback und Kommentare im Prüfmodus und bedanken uns im V
 
 [2026-12-01_Handreichung_barrierefreie_Daten_v5.docx](https://github.com/user-attachments/files/35685809/2026-12-01_Handreichung_barrierefreie_Daten_v5.docx) 
 
-[2026-12-08_Handreichung_barrierefreie_Daten_v6.docx](https://github.com/user-attachments/files/35685809/2026-12-08_Handreichung_barrierefreie_Daten_v6.docx) 
-
-(**aktuelle Version** zum Weiterarbeiten)
+[2026-12-08_Handreichung_barrierefreie_Daten_v6.docx](https://github.com/user-attachments/files/35685809/2026-12-08_Handreichung_barrierefreie_Daten_v6.docx) (**aktuelle Version** zum Weiterarbeiten)
 
 
 Kommentierte Versionen bitte nachfolgend versioniert beifügen, ohne die Originaldatei zu entfernen. 
